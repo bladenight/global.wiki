@@ -27,3 +27,6 @@ Web site:
 
 ## Other
   * Display tunnels/bridges for pedestrians and bikers to cross the bladenight safely
+
+## Development
+  * Storage: support at least one inline solution (files, sqlite, h2...)
