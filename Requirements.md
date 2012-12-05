@@ -24,3 +24,6 @@ Web site:
   * Change route type from a web interface
   * Restart the server
   * Manage users, groups, permission (for instance admin rights)
+
+## Other
+  * Display tunnels/bridges for pedestrians and bikers to cross the bladenight safely
