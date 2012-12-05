@@ -1,8 +1,9 @@
+#Requirements and ideas
 ## Integration with existing infrastructure
 Web site:
   * See the map and the route in advance
-  * Statistics in realtime
   * Map view in realtime (like on the mobile clients)
+  * Statistics in realtime
   * Statistics about past events (number of participants, avg speed...)
 
 ## Social features
