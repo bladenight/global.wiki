@@ -1,1 +1,13 @@
 Welcome to the global wiki!
+
+Here is the info about the legacy applications:
+  * Bladenight Tracker (Jakob)
+    * [[Jakob Protokoll]]
+  * Bladenight App (Olivier)
+    * [[Olivier How to build]]
+
+Here is are pages on our current work:
+  * [[Requirements]]
+  * [[Mockups]]
+
+Check out also [the list of all pages on this Wiki](https://github.com/bladenight/global/wiki/_pages).
