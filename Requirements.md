@@ -7,8 +7,14 @@ Web site:
   * Statistics in realtime
   * Statistics about past events (number of participants, avg speed...)
 
+User and groups:
+  * Users can create an account
+  * Users can reset their password
+  * Users can be added to groups (Bladeguard teams, admins...)
+  * Permissions can be set for the different groups (see Administration)
+
 ## Social features
-  * Add a friend
+  * Add a friend. Possible media: in the app only; by SMS
   * Find a friend ("Bob is 200m ahead of you")
 
 ## Bladeguard specific features
@@ -25,8 +31,14 @@ Web site:
   * Restart the server
   * Manage users, groups, permission (for instance admin rights)
 
+## Advertisement (see also [[Advertisement]])
+  * Support at least one ad network
+  * Allow to add specific ads for the sponsors (AOK ?)
+
+
 ## Other
   * Display tunnels/bridges for pedestrians and bikers to cross the bladenight safely
 
 ## Development
   * Storage: support at least one inline solution (files, sqlite, h2...)
+
