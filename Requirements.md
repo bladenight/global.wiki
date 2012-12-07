@@ -35,6 +35,8 @@ User and groups:
   * Support at least one ad network
   * Allow to add specific ads for the sponsors (AOK ?)
 
+## Privacy
+  * Comply with the german Datenschutz
 
 ## Other
   * Display tunnels/bridges for pedestrians and bikers to cross the bladenight safely
