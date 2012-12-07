@@ -33,10 +33,11 @@ Web site:
   * Protect against eavesdropping
 
 ## Administration
-  * Change route type from the clients
-  * Change route type from a web interface
-  * Restart the server
-  * Manage users, groups, permission (for instance admin rights)
+  * Allow all administration tasks from both mobile clients and web interface
+  * Set active route to predefined route
+  * Modify active and predefined routes
+  * Restart remotely the server
+  * Manage users, groups, permissions (for instance admin rights)
 
 ## Advertisement (see also [[Advertisement]])
   * Support at least one ad network
