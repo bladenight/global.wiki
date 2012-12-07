@@ -14,7 +14,7 @@ Web site:
   * Statistics in realtime
   * Statistics about past events (number of participants, avg speed...)
 
-User and groups:
+## User and groups
   * Users can create an account
   * Users can reset their password
   * Users can be added to groups (Bladeguard teams, admins...)
