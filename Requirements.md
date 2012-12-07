@@ -1,5 +1,12 @@
 Put here the requirements and ideas you have for the whole application. We will sort them out and prioritize them later.
 
+## Clients
+  * Android phones (>2.2)
+  * Android tablets (>2.2)
+  * iPhone(s)
+  * iPad(s)
+  * Web site
+
 ## Integration with existing infrastructure
 Web site:
   * See the map and the route in advance
