@@ -1,13 +1,14 @@
 Put here the requirements and ideas you have for the whole application. We will sort them out and prioritize them later.
 
 ## Clients
-  * Android phones (>=2.2)
+  * Android phones >=2.2 (90% of Android market share)
   * Android tablets (>=2.2)
-    * No need for optimization, but reasonnable look&feel
+    * No need for optimization, but reasonable look&feel
   * iPhone
-    * iOS >= 5 (90% market share)
+    * iOS >= 5 (90% of iOS market share)
   * iPad(s)
     * iOS >= 5
+    * No need for optimization, but reasonable look&feel
   * Windows Phone 8
   * Web site
 
