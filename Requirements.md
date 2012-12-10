@@ -14,6 +14,22 @@ Web site:
   * Statistics in realtime
   * Statistics about past events (number of participants, avg speed...)
 
+## Main features
+Display a map with :
+  * My position
+  * My friends
+  * Users of my groups
+
+Display a progress bar with :
+  * My position
+  * My friends
+  * Users of my groups
+
+Display:
+  * Route length
+  * Procession length
+  * Current linear position on the route (2.4 of 10.6km)
+
 ## User and groups
   * Users can create an account
   * Users can reset their password
