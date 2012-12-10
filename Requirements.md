@@ -29,6 +29,7 @@ Display:
   * Route length
   * Procession length
   * Current linear position on the route (2.4 of 10.6km)
+  * Current/average speed
 
 ## User and groups
   * Users can create an account
