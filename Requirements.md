@@ -59,6 +59,7 @@ Display:
 
 ## Administration
   * Allow all administration tasks from both mobile clients and web interface
+  * Upload GPX files as route
   * Set active route to predefined route
   * Modify active and predefined routes
   * Restart remotely the server
