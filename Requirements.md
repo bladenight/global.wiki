@@ -46,37 +46,47 @@ Display:
   * Current linear position on the route (2.4 of 10.6km)
   * Current/average speed
 
-## Bladenight event statistics
+## Bladenight event statistics (after the facts)
   * Took place / cancelled
   * Average speed
   * Average procession length
   * Real start/end time
   * Fluidity
   * Heat map showing the traffic jam spots
+  * Replay the bladenight (with all features of the client, e.g. heat map...)
 
 ## User and groups
   * Users can create an account
   * Users can reset their password
+    * With SMS ? Email ? Facebook ? Google ?
   * Users can request to be added to groups (Bladeguard teams, admins...)
   * Group owners can request users to add them to their group
   * Permissions can be set for the different groups (see Administration)
 
+User auth required for:
+  * Friends
+  * Groups
+  * Web site
+
 ## Social features
   * Add a friend. Possible media: in the app only; by SMS
   * Find a friend ("Bob is 200m ahead of you")
+  * Import contacts from:
+    * Address book
+    * Facebook
 
 ## Bladeguard specific features
-  * Call for help (BRK)
   * Evaluate time until the procession drove past (to inform waiting car drivers)
-  * Number of bladeguards in the front
+  * Call for help (BRK)
+  * Message to group
 
 ## Security
   * Identify client software 
-  * Protect against eavesdropping
+  * Protect against network eavesdropping
 
 ## Administration
   * Allow all administration tasks from both mobile clients and web interface
-  * Upload GPX files as route
+  * Upload new route (GPX, KML..)
   * Set active route to predefined route
   * Modify active and predefined routes
   * Restart remotely the server
@@ -94,6 +104,7 @@ Display:
   * Safety function to avoid people to watch their phones while inlining
   * Offline modus
   * Save coordinates locally, export as GPX
+  * Broadcast message to all participants
 
 ## Development
   * Storage: support at least one inline solution (files, sqlite, h2...)
