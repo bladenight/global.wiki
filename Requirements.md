@@ -28,6 +28,7 @@ Display a map with :
     * Route
     * Procession
     * Group
+    * Me
   * Auto zoom (e.g. follow automatically)
 
 Display a progress bar with :
@@ -56,7 +57,8 @@ Display:
 ## User and groups
   * Users can create an account
   * Users can reset their password
-  * Users can be added to groups (Bladeguard teams, admins...)
+  * Users can request to be added to groups (Bladeguard teams, admins...)
+  * Group owners can request users to add them to their group
   * Permissions can be set for the different groups (see Administration)
 
 ## Social features
@@ -89,6 +91,7 @@ Display:
 
 ## Other
   * Display tunnels/bridges for pedestrians and bikers to cross the bladenight safely
+  * Safety function to avoid people to watch their phones while inlining
 
 ## Development
   * Storage: support at least one inline solution (files, sqlite, h2...)
