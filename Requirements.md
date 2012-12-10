@@ -35,7 +35,7 @@ Display a progress bar with :
   * My position
   * My friends
   * Users of my groups
-  * Width can represent: route
+  * Width can represent:
     * procession
     * route
     * map section
@@ -92,6 +92,8 @@ Display:
 ## Other
   * Display tunnels/bridges for pedestrians and bikers to cross the bladenight safely
   * Safety function to avoid people to watch their phones while inlining
+  * Offline modus
+  * Save coordinates locally, export as GPX
 
 ## Development
   * Storage: support at least one inline solution (files, sqlite, h2...)
