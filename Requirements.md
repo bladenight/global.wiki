@@ -23,11 +23,21 @@ Display a map with :
   * My position
   * My friends
   * Users of my groups (at least for Bladeguards)
+  * "Heat map" of the procession, to see high density areas (e.g. traffic jam)
+  * Zoom on:
+    * Route
+    * Procession
+    * Group
+  * Auto zoom (e.g. follow automatically)
 
 Display a progress bar with :
   * My position
   * My friends
   * Users of my groups
+  * Width can represent: route
+    * procession
+    * route
+    * map section
 
 Display:
   * Route length
@@ -56,6 +66,7 @@ Display:
 ## Bladeguard specific features
   * Call for help (BRK)
   * Evaluate time until the procession drove past (to inform waiting car drivers)
+  * Number of bladeguards in the front
 
 ## Security
   * Identify client software 
