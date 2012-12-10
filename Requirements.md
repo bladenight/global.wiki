@@ -1,10 +1,14 @@
 Put here the requirements and ideas you have for the whole application. We will sort them out and prioritize them later.
 
 ## Clients
-  * Android phones (>2.2)
-  * Android tablets (>2.2)
-  * iPhone(s)
+  * Android phones (>=2.2)
+  * Android tablets (>=2.2)
+    * No need for optimization, but reasonnable look&feel
+  * iPhone
+    * iOS >= 5 (90% market share)
   * iPad(s)
+    * iOS >= 5
+  * Windows Phone 8
   * Web site
 
 ## Integration with existing infrastructure
@@ -18,7 +22,7 @@ Web site:
 Display a map with :
   * My position
   * My friends
-  * Users of my groups
+  * Users of my groups (at least for Bladeguards)
 
 Display a progress bar with :
   * My position
