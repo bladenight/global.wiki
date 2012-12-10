@@ -4,3 +4,4 @@
 Possible limitations:
   * Websockets
   * Notifications
+  * Ads
