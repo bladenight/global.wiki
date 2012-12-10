@@ -31,6 +31,14 @@ Display:
   * Current linear position on the route (2.4 of 10.6km)
   * Current/average speed
 
+## Bladenight event statistics
+  * Took place / cancelled
+  * Average speed
+  * Average procession length
+  * Real start/end time
+  * Fluidity
+  * Heat map showing the traffic jam spots
+
 ## User and groups
   * Users can create an account
   * Users can reset their password
