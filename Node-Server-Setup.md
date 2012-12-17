@@ -43,9 +43,20 @@ To check it out, you will need to install git itself: `aptitude install git` and
 
 ## MySQL
 
-Installation of MySQL server on debian should be pretty straight-forward. just run `aptitude install mysql-server` on your console.
+Installation of MySQL server on debian should be pretty straight-forward. just run `aptitude install mysql-server` on your console. The setup will ask you for the root mysql user password. I'd advise you to set one of your choice, but it really is up to you. The server can be configured to use its own user & password.
 
-The database structure required by the server is provided in the source code. Go to your checkout directory and run `mysql 
+Once the setup is complete, create the database and set its permissions:
+
+<pre>
+    mysql
+    create database bladeguardtracker;
+    grant select, update, insert, delete on bladeguardtracker.* to user@localhost identified by 'password';
+    exit
+</pre>
+
+The username and password specified in the previous step must match the ones that are configured in the db.js file from the repository. please update the file if necessary (but please don't push it to the repository).
+
+The database structure required by the server is provided in the source code. Go to your checkout directory and run `mysql bladeguardtracker < db-structure.sql`.
 
 ## SSL
 
