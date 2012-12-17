@@ -1,4 +1,3 @@
-
 ## Target platform/clients
   * Windows Phone 8
   * Android tablets (>=2.2)
@@ -17,12 +16,15 @@
 ## Map view
   * "Heat map" of the procession, to see high density areas (e.g. traffic jam)
   * Display users of my groups (at least for Bladeguards)
+  * Customizable data fields on top of the map (speed...)
 
 ## Progress bar view
   * Display users of my groups (at least for Bladeguards)
+  * Customizable data fields on top  (speed...)
 
 ## Data view 
   * Width of the progress bar can represent also the displayed map section
+  * Customizable screen: user can decide to show/hide/move data fields
 
 ## Bladenight event statistics (after the facts)
   * Took place / cancelled
