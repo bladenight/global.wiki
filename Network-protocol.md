@@ -1,6 +1,18 @@
+## Events information
+  * List of events
+    * Date
+    * Route name
+    * Status
+    * # Participants
+
 ## Route information
   * name (e.g. "Nord - kurz")
   * segment list
+
+## Friend list
+  * For each friend:
+    * Hash of device ID
+    * User name
 
 ## Real-time information
 ### Procession information
@@ -11,3 +23,4 @@
   * My position
   * Position of my friends
 
+## Friend confirmation
