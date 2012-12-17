@@ -18,13 +18,13 @@ While writing this document, i used an Debian/GNU Linux AMI provided by Amazon M
 
 ## Node.js
 
-For node.js a compile-from-source install is recommended. Packages from distribution sources are usually outdated and slow.
+For node.js a compile-from-source install is recommended. Packages from distribution sources are usually outdated and slow, but they should work as well. feel free to try.
 
 To install on a bare debian system, follow these basic steps:
 
 * become root: `sudo bash` (skip this step if you already are root)
-* install node.js dependencies: `aptitude install libssl-dev`
-* install node.js:
+* install node.js dependencies: `aptitude install python build-essential libssl-dev`
+* install node.js: (feel free to substitute the current version .tar.gz during this step)
 <pre>
     cd /usr/src
     wget http://nodejs.org/dist/v0.8.16/node-v0.8.16.tar.gz
@@ -32,3 +32,5 @@ To install on a bare debian system, follow these basic steps:
     cd node-v0.8.16
     ./configure && make && make install
 </pre>
+* get a cup of coffee, previous step will take some time.
+* to verify installation, type `node -v` into console. node should answer you with its version number.
