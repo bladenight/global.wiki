@@ -9,7 +9,7 @@ To be clarified before we start to write code as a team.
 ## Network protocol
 Options:
   * Protocol
-    * Websockets
+    * [Websockets](http://www.websocket.org/)
     * Websockets with [WAMP](http://wamp.ws/)
     * HTTP / HTTPS standard GET/POST
     * HTTP / HTTPS long polling
