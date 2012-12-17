@@ -47,6 +47,14 @@ Installation of MySQL server on debian should be pretty straight-forward. just r
 
 The database structure required by the server is provided in the source code. Go to your checkout directory and run `mysql 
 
+## SSL
+
+The server uses https as its communication protocol. for that it needs a public key (=certificate) and a corresponding private key to ensure authentication and encryption.
+
+To generate the necessary files (they are *not* provided by the git repository and - since the private key should never be made available publicly - should *never* be added to it) you can use openssl.
+
+Please note that as of now, the BladeGuard Tracker for iPhone will only accept the production key of the live server and reject any other key (yes, even the one you are about to generate). this is due to the fact that the iOS libs will only accept certificates that have been signed by known certificate authorities (which would amount to several hundred dollars) or hard-coded certificates (which is free, but requires the developer to integrate the server certificate directly into the app).
+
 ## Running the server
 
 The server requires root privileges to run (it needs access to privileged port 443).
