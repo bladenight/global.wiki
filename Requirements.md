@@ -1,15 +1,21 @@
-Put here the requirements and ideas you have for the whole application. We will sort them out and prioritize them later.
+The primary goal of the project is a mobile application for the Bladenight participants (vs. bladeguards, BRK, organizers...).
 
-## Clients
+## General requirements
+  * Main audience: bladenight participant owning a smartphone
+  * Keep support effort as low as possible on developers/organizer side
+
+## Target platform/clients
+High priority:
   * Android phones >=2.2 (90% of Android market share)
+  * iPhone iOS >= 5 (90% of iOS market share)
+
+Low priority:
+  * Windows Phone 8
   * Android tablets (>=2.2)
     * No need for optimization, but reasonable look&feel
-  * iPhone
-    * iOS >= 5 (90% of iOS market share)
   * iPad(s)
     * iOS >= 5
     * No need for optimization, but reasonable look&feel
-  * Windows Phone 8
   * Web site
 
 ## Integration with existing infrastructure
