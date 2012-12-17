@@ -111,3 +111,7 @@ The server requires root privileges to run (it needs access to privileged port 4
 To start the server, go to your checkout dir and enter `node server.js`. The server will now start up (and ask you for the private key password, if you enabled password protection in the SSL step).
 
 To keep the server running, run it inside a screen session (`aptitude install screen`) or use some sort of supervisor.
+
+## Simple Server availability test
+
+To see if your installation process was successful, simply point your browser to https://<your-server-name-or-ip>/bgt/static/demo.html. After you accepted the untrusted certificate (your browser *should* warn you, at least as long as you use a self-signed, untrusted certificate) you should see a simple web page with a google map of munich. If you made it to this point, the server is up and running, you can now setup your client application.
