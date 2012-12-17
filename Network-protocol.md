@@ -23,4 +23,3 @@
   * My position
   * Position of my friends
 
-## Friend confirmation
