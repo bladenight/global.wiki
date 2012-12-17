@@ -70,7 +70,7 @@ Possible process:
   * Friend's client sends confirmation (and device id hash) to the server
 
 Possible addition:
-  * Each user gives himself a name (which is not a user ID) the first time he wants to make a connection
+  * Each user gives himself a name (which is not a user ID, just a display name) at the latest the first time he wants to make a connection. It's stored in the app configuration
   * Server dispatches the user names between the (connected) clients
   * Users can still modify the names of the friends locally
 
