@@ -23,6 +23,9 @@ Risks:
 
 To reduce the risks with the providers, we could also support several protocols, and use standard GET/POST as a fallback.
 
+Links:
+  * http://blog.hekkers.net/2012/12/09/websockets-and-mobile-network-operators/
+
 ## Server
 Where is the server hosted ?
 
