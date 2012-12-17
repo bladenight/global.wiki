@@ -10,5 +10,5 @@ Here is the info about the legacy applications:
 Here is are pages on our current work:
   * [[Requirements]]
   * [[Mockups]]
-
+  * [[Open topics]]
 Check out also [the list of all pages on this Wiki](https://github.com/bladenight/global/wiki/_pages).
