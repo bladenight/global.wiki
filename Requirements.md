@@ -1,7 +1,9 @@
-The primary goal of the project is a mobile application for the Bladenight participants (vs. bladeguards, BRK, organizers...).
+The primary goal of the project is a mobile application for the Bladenight participants (vs. bladeguards, BRK, organizers...). This page lists the high prio requirements toward that goal.
+
+You may also be interested in the [[Low priority requirements]].
 
 ## General requirements
-  * Main audience: bladenight participant owning a smartphone
+  * Main audience: bladenight participants owning a smartphone
   * Keep support effort as low as possible on developers/organizer side
 
 ## Target platform/clients
