@@ -43,7 +43,7 @@ To check it out, you will need to install git itself: `aptitude install git` and
 
 ## MySQL
 
-Installation of MySQL server on debian should be pretty straight-forward. just run `aptitude install mysql5-server` on your console.
+Installation of MySQL server on debian should be pretty straight-forward. just run `aptitude install mysql-server` on your console.
 
 The database structure required by the server is provided in the source code. Go to your checkout directory and run `mysql 
 
