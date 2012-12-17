@@ -10,6 +10,7 @@ To be clarified before we start to write code as a team.
 Options:
   * Protocol
     * Websockets
+    * Websockets with [WAMP](http://wamp.ws/)
     * HTTP / HTTPS standard GET/POST
     * HTTP / HTTPS long polling
   * Ports
