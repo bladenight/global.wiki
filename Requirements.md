@@ -61,6 +61,15 @@ We can reuse code from Olivier for Android, but it's not critical because it's v
 ### Risks
 This requires to set up a network first, and therefore a kind of authentication mechanism. On the other hand, we want to keep things as simple as possible, both for the users and for us (reliability, support effort).
 
+Possible process:
+  * User clicks on "Add friend"
+  * Client connects to the server with the device id
+  * Server sends back a random token (6 digits)
+  * User gives this token to his friend (orally, SMS, email...)
+  * Friend enters token on his client
+  * Friend's client sends confirmation (and device id) to the server
+  * Server stores the friend connection
+
 ## Security
   * Identify client software 
 
