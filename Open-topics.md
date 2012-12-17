@@ -34,4 +34,7 @@ Where is the server hosted ?
 
 Requires clarification with Greencity
 
+## Safety option
+Is is required to prevent or limit usage of the app while the user is moving ?
 
+Requires clarification with Greencity
