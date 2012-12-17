@@ -20,6 +20,8 @@ Risks:
   * Anything outside of standard HTTP(s) GET/POST could cause problems with some mobile providers
   * Using standard ports means that we can share the host with an unrelated web server
 
+To reduce the risks with the providers, we could also support several protocols, and use standard GET/POST as a fallback.
+
 ## Server
 Where is the server hosted ?
 
