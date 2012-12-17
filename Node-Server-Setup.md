@@ -1,0 +1,22 @@
+# How to setup Jakob's node.js Server
+
+## Introduction
+
+This guide should give you a short overview of how to setup the node.js Server (the one that has been used as backend for Jakob's "BladeGuard Tracker" since 2010) on a pretty much bare Debian Base System.
+
+The server should work on other platforms too (pretty much any linux distribution should work, as well as unix-based systems... and in theory it should be possible to get it running on windows too) but debian is the "official" distribution and this description will contain some debian-specific instructions that will need to be adopted.
+
+The "live" server currently runs on Amazon EC2 Linux, which is based on RedHat.
+
+## Basic Requirements
+
+* Node.js (v0.6 or later; instructions to install from source are given below)
+* MySQL (v5.0 or later recommended)
+* an SSL certificate & private key pair (used for https:// encryption; see separate section below)
+
+## Node.js
+
+For node.js a compile-from-source install is recommended. Packages from distribution sources are usually outdated and slow.
+
+To install on a bare debian system, follow these basic steps:
+
