@@ -3,7 +3,7 @@ Welcome to the wiki for the development of the Bladenight applications!
 Here is the info about the legacy applications:
   * Bladenight Tracker (Jakob)
     * [[Jakob Protokoll]]
-    * [[Node Server Setup]]
+    * [[Jakob Node Server Setup]]
   * Bladenight App (Olivier)
     * [[Olivier How to build]]
 
