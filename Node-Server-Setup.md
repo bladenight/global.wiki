@@ -34,3 +34,23 @@ To install on a bare debian system, follow these basic steps:
 </pre>
 * get a cup of coffee, previous step will take some time.
 * to verify installation, type `node -v` into console. node should answer you with its version number.
+
+## GIT
+
+The server source code is held in a git repository under https://github.com/bladenight/bladeguardserver.
+
+To check it out, you will need to install git itself: `aptitude install git` and then clone it to a directory of your choice: `git clone git@github.com:bladenight/bladeguardserver.git`.
+
+## MySQL
+
+Installation of MySQL server on debian should be pretty straight-forward. just run `aptitude install mysql5-server` on your console.
+
+The database structure required by the server is provided in the source code. Go to your checkout directory and run `mysql 
+
+## Running the server
+
+The server requires root privileges to run (it needs access to privileged port 443).
+
+To start the server, go to your checkout dir and enter `node server.js`. The server will now start up (and ask you for the private key password, if you enabled password protection in the SSL step).
+
+To keep the server running, run it inside a screen session (`aptitude install screen`) or use some sort of supervisor.
