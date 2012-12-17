@@ -8,6 +8,8 @@ The server should work on other platforms too (pretty much any linux distributio
 
 The "live" server currently runs on Amazon EC2 Linux, which is based on RedHat.
 
+While writing this document, i used an Debian/GNU Linux AMI provided by Amazon Marketplace (see https://aws.amazon.com/marketplace/pp/B00AA27RK4)
+
 ## Basic Requirements
 
 * Node.js (v0.6 or later; instructions to install from source are given below)
@@ -19,4 +21,3 @@ The "live" server currently runs on Amazon EC2 Linux, which is based on RedHat.
 For node.js a compile-from-source install is recommended. Packages from distribution sources are usually outdated and slow.
 
 To install on a bare debian system, follow these basic steps:
-
