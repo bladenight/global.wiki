@@ -48,10 +48,10 @@ Installation of MySQL server on debian should be pretty straight-forward. just r
 Once the setup is complete, create the database and set its permissions:
 
 <pre>
-    mysql
-    create database bladeguardtracker;
-    grant select, update, insert, delete on bladeguardtracker.* to user@localhost identified by 'password';
-    exit
+mysql
+create database bladeguardtracker;
+grant select, update, insert, delete on bladeguardtracker.* to user@localhost identified by 'password';
+exit
 </pre>
 
 The username and password specified in the previous step must match the ones that are configured in the db.js file from the repository. please update the file if necessary (but please don't push it to the repository).
@@ -65,6 +65,10 @@ The server depends on a set of libraries (see the file `package.json` in the che
 aptitude install libmysqlclient-dev
 npm install .
 </pre>
+
+## Importing maps
+
+The server currently needs at least one map in its database before it can start. The `addmap.js` script is available in the server checkout directory to import .gpx files right into the server database.
 
 ## SSL
 
