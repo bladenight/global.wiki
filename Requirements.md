@@ -63,12 +63,16 @@ This requires to set up a network first, and therefore a kind of authentication 
 
 Possible process:
   * User clicks on "Add friend"
-  * Client connects to the server with the device id
+  * Client connects to the server with a hash of the device id
   * Server sends back a random token (6 digits)
   * User gives this token to his friend (orally, SMS, email...)
   * Friend enters token on his client
-  * Friend's client sends confirmation (and device id) to the server
-  * Server stores the friend connection
+  * Friend's client sends confirmation (and device id hash) to the server
+
+Possible addition:
+  * Each user gives himself a name (which is not a user ID) the first time he wants to make a connection
+  * Server dispatches the user names between the (connected) clients
+  * Users can still modify the names of the friends locally
 
 ## Security
   * Identify client software 
@@ -104,7 +108,7 @@ It requires to identify the administrators as such. How ?
   * Display tunnels/bridges for pedestrians and bikers to cross the bladenight safely
 
 ### Risks
-  * Data has to be available (potential data sources: Openstreetmap, survey)
+  * Data has to be available (potential data sources: Openstreetmap, survey). It's easy to generate it manually though, for every route
 
 ## Safety
   * Safety function to avoid people to watch their phones while skating
