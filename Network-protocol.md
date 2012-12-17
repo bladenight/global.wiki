@@ -6,6 +6,7 @@
 ### Procession information
   * Start
   * End
+
 ### User information
   * My position
   * Position of my friends
