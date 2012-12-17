@@ -18,7 +18,7 @@ While writing this document, i used an Debian/GNU Linux AMI provided by Amazon M
 
 ## Node.js
 
-For node.js a compile-from-source install is recommended. Packages from distribution sources are usually outdated and slow, but they should work as well. feel free to try.
+For node.js a compile-from-source install is recommended. Packages provided by distributions are usually outdated and slow, but they should work as well. feel free to try.
 
 To install on a bare debian system, follow these basic steps:
 
