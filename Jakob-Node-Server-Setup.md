@@ -114,4 +114,4 @@ To keep the server running, run it inside a screen session (`aptitude install sc
 
 ## Simple Server availability test
 
-To see if your installation process was successful, simply point your browser to https://[your-server-name-or-ip]/bgt/static/demo.html. After you accepted the untrusted certificate (your browser *should* warn you, at least as long as you use a self-signed, untrusted certificate) you should see a simple web page with a google map of munich. If you made it to this point, the server is up and running, you can now setup your client application.
+To see if your installation process was successful, simply point your browser to `https://[your-server-name-or-ip]/bgt/static/demo.html`. After you accepted the untrusted certificate (your browser *should* warn you, at least as long as you use a self-signed, untrusted certificate) you should see a simple web page with a google map of munich. If you made it to this point, the server is up and running, you can now setup your client application.
