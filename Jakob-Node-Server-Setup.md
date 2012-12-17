@@ -26,11 +26,11 @@ To install on a bare debian system, follow these basic steps:
 * install node.js dependencies: `aptitude install python build-essential libssl-dev`
 * install node.js: (feel free to substitute the current version .tar.gz during this step)
 <pre>
-    cd /usr/src
-    wget http://nodejs.org/dist/v0.8.16/node-v0.8.16.tar.gz
-    tar xfz node-v0.8.16.tar.gz
-    cd node-v0.8.16
-    ./configure && make && make install
+cd /usr/src
+wget http://nodejs.org/dist/v0.8.16/node-v0.8.16.tar.gz
+tar xfz node-v0.8.16.tar.gz
+cd node-v0.8.16
+./configure && make && make install
 </pre>
 * get a cup of coffee, previous step will take some time.
 * to verify installation, type `node -v` into console. node should answer you with its version number.
@@ -68,7 +68,7 @@ npm install .
 
 ## Importing maps
 
-The server currently needs at least one map in its database before it can start. The `addmap.js` script is available in the server checkout directory to import .gpx files right into the server database.
+The server currently needs at least one map in its database before it can start. The `addmap.js` script is available in the server checkout directory to import .gpx files right into the server database. Upload a GPX route file to the server and run the script at least once to import one map into the database: `node addmap.js /path/to/gpxfile.gpx`
 
 ## SSL
 
