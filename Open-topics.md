@@ -25,6 +25,9 @@ To reduce the risks with the providers, we could also support several protocols,
 
 Links:
   * http://blog.hekkers.net/2012/12/09/websockets-and-mobile-network-operators/
+  * http://caniuse.com/websockets
+  * http://stackoverflow.com/questions/2201317/why-dont-current-websocket-client-implementations-support-proxies
+  * https://en.wikipedia.org/wiki/WebSocket#Proxy_traversal
 
 ## Server
 Where is the server hosted ?
