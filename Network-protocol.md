@@ -8,6 +8,7 @@
 ## Route information
   * name (e.g. "Nord - kurz")
   * segment list
+  * bridges and tunnels
 
 ## Friend list
   * For each friend:
