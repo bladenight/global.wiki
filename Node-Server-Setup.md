@@ -35,11 +35,13 @@ To install on a bare debian system, follow these basic steps:
 * get a cup of coffee, previous step will take some time.
 * to verify installation, type `node -v` into console. node should answer you with its version number.
 
-## GIT
+## Checking out the server
 
 The server source code is held in a git repository under https://github.com/bladenight/bladeguardserver.
 
 To check it out, you will need to install git itself: `aptitude install git` and then clone it to a directory of your choice: `git clone git@github.com:bladenight/bladeguardserver.git`.
+
+The server depends on a set of javascript libraries (see the file `package.json` in the checkout), so after your repository clone is done, `cd bladeguardserver` and `npm install .`.
 
 ## MySQL
 
