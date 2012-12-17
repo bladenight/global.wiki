@@ -23,3 +23,5 @@
   * My position
   * Position of my friends
 
+## Change route for upcoming event
+  * Route name
