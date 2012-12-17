@@ -8,13 +8,17 @@ To be clarified before we start to write code as a team.
 
 ## Network protocol
 Options:
-  * Websockets / HTTP / HTTPS
-  * Standard ports (80/443) / Non-standard ports
+  * Protocol
+    * Websockets
+    * HTTP / HTTPS standard GET/POST
+    * HTTP / HTTPS long polling
+  * Ports
+    * Standard ports (80/443)
+    * Non-standard ports
 
 Risks:
-  * Non-standard ports can problems with some network providers
-  * Websockets may cause problems with some network providers (proxies?)
-
+  * Anything outside of standard HTTP(s) GET/POST could cause problems with some mobile providers
+  * Using standard ports means that we can share the host with an unrelated web server
 
 ## Server
 Where is the server hosted ?
