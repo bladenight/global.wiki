@@ -111,7 +111,7 @@ It requires to identify the administrators as such. How ?
   * Data has to be available (potential data sources: Openstreetmap, survey). It's easy to generate it manually though, for every route
 
 ## Safety
-  * Safety function to avoid people to watch their phones while skating
+  * Safety function to avoid people to watch their phones while skating (to be confirmed if required, e.g. by Greencity)
 
 ## Development
   * Storage: support at least one inline solution (files, sqlite, h2...)
