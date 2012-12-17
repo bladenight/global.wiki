@@ -81,13 +81,15 @@ Please note that as of now, the BladeGuard Tracker for iPhone will only accept t
 To generate a simple self-signed ssl certificate, change to your server checkout directory and follow these steps (you don't need to alter the config if you keep the directory and file names):
 
 <pre>
-cd config/keys
+cd config
+mkdir keys
+cd keys
 openssl genrsa -out key.pem 1024
 openssl req -new -key key.pem -out cert.csr
 openssl x509 -req -days 365 -in cert.csr -signkey key.pem -out cert.pem
 </pre>
 
-Example answers for step 3:
+Example answers for the CSR generation step:
 
 <pre>
 Country Name (2 letter code) [AU]:DE
