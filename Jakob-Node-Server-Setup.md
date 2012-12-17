@@ -78,6 +78,32 @@ To generate the necessary files (they are *not* provided by the git repository a
 
 Please note that as of now, the BladeGuard Tracker for iPhone will only accept the production key of the live server and reject any other key (yes, even the one you are about to generate). this is due to the fact that the iOS libs will only accept certificates that have been signed by known certificate authorities (which would amount to several hundred dollars) or hard-coded certificates (which is free, but requires the developer to integrate the server certificate directly into the app).
 
+To generate a simple self-signed ssl certificate, change to your server checkout directory and follow these steps (you don't need to alter the config if you keep the directory and file names):
+
+<pre>
+cd config/keys
+openssl genrsa -out key.pem 1024
+openssl req -new -key key.pem -out cert.csr
+openssl x509 -req -days 365 -in cert.csr -signkey key.pem -out cert.pem
+</pre>
+
+Example answers for step 3:
+
+<pre>
+Country Name (2 letter code) [AU]:DE
+State or Province Name (full name) [Some-State]:Bavaria
+Locality Name (eg, city) []:Munich
+Organization Name (eg, company) [Internet Widgits Pty Ltd]:Green City
+Organizational Unit Name (eg, section) []:Blade Night
+Common Name (eg, YOUR name) []:server.domain.name
+Email Address []:webmaster@domain.name
+
+Please enter the following 'extra' attributes
+to be sent with your certificate request
+A challenge password []:
+An optional company name []:
+</pre>
+
 ## Running the server
 
 The server requires root privileges to run (it needs access to privileged port 443).
