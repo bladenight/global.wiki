@@ -1,3 +1,5 @@
+This is a draft for a network protocol based on [WAMP](http://wamp.ws/).
+
 ## Examples
 ### Application started on the sunday to view the route for the monday
   * Client starts
