@@ -115,4 +115,6 @@ It requires to identify the administrators as such. How ?
 
 ## Development
   * Storage: support at least one inline solution (files, sqlite, h2...)
+  * It shall be possible to define the server URL manually
+
 
