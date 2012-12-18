@@ -16,8 +16,23 @@
   * Client->Server : SUBSCRIBE RealTimeUpdate
 8:55 (5 min before scheduled start) : client starts its GPS, and gets first fix
   * Client->Server : PUBLISH participantUpdate
+9:00 server starts broadcasting the information to all connected clients
+  * Client<-Server : PUBLISH RealTimeUpdate
+  * Client<-Server : PUBLISH RealTimeUpdate
+  * Client<-Server : PUBLISH RealTimeUpdate
 
-
+### Creating of a friend relationship
+  * User clicks the button "Invite friend"
+  * Client->Server : RPC createFriendshipToken
+    * Output: "457059"
+  * User communicates token to his friend (orally, SMS, email)
+  * Friends clicks the button "Accept friend invitation"
+  * Friends enters the token
+  * Client->Server : RPC acceptFriendshipToken
+    * Input: the token
+  * Server creates friendship in its database
+    
+  
 ## Remote procedure calls (RPC)
 ### getAllEvents
 Input:
@@ -65,6 +80,19 @@ Input:
   * newRouteName : String ; may be null
   * newDecision : String ; may be null
   
+### createFriendShipToken
+Input:
+  * None
+  
+Output:
+  * token : Integer
+  
+### acceptFriendshipToken
+Input:
+  * token : Integer
+  
+Output:
+  * None
   
   
 ## WAMP events published by clients
