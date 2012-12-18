@@ -113,6 +113,10 @@ It requires to identify the administrators as such. How ?
 ## Safety
   * Safety function to avoid people to watch their phones while skating (to be confirmed if required, e.g. by Greencity)
 
+## Logging
+  * Log as much as necessary to be able to replay a full bladenight, for testing purpose and also potentially for statistics
+  * Log network protocol errors, to detect problems due to the network providers, connections...
+
 ## Development
   * Storage: support at least one inline solution (files, sqlite, h2...)
   * It shall be possible to define the server URL manually
