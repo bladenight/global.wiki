@@ -6,7 +6,13 @@
   * participants : Integer ; valid only if ( date > today and decision = "CONFIRMED")
 
 ### EventList
-  * Array of Event
+  * events : array of Event
+
+### GpsInfo
+  * lat : double
+  * long : double
+  * accuracy : double
+  * speed : double
 
 ## Remote procedure calls (RPC)
 ### getAllEvents
@@ -23,3 +29,12 @@ Input:
 Output:
   * Event
 
+## WAMP events published by clients
+### participantUpdate
+Published by:
+  * Clients
+
+Input:
+  * GpsInfo
+
+## WAMP events published by server
