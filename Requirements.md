@@ -26,6 +26,8 @@ Potential map frameworks (we could support several): Google Maps, Openstreetmap 
 ### Risks
 No risk, feature is pretty straight-forward.
 
+For Mapsforge, we would have to create our own style sheet, because not many people like the default rendering.
+
 ### Code reuse
 We can reuse code from the both legacy apps, but it's not critical because it's very straight-forward.
 
