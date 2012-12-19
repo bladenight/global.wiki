@@ -54,7 +54,7 @@ grant select, update, insert, delete on bladeguardtracker.* to user@localhost id
 exit
 </pre>
 
-The username and password specified in the previous step must match the ones that are configured in the db.js file from the repository. please update the file if necessary (but please don't push it to the repository).
+The username and password specified in the previous step must match the ones that are configured in the config/db.json file from the repository. please update the file if necessary (but please don't push it to the repository).
 
 The database structure required by the server is provided in the source code. Go to your checkout directory and run `mysql bladeguardtracker < db-structure.sql`.
 
