@@ -84,6 +84,16 @@ Possible addition:
   * Server dispatches the user names between the (connected) clients
   * Users can still modify the names of the friends locally
 
+This feature could also optionally support integration with:
+  * Facebook (auth + import of contacts)
+  * Google (auth + import of contacts)
+  * OpenAuth
+  * OpenID
+Following aspects have to be considered:
+  * Legal
+  * Development effort
+  * User friendliness
+
 ## Security
   * Identify client software 
 
