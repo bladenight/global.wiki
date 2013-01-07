@@ -38,3 +38,14 @@ Requires clarification with Greencity
 Is is required to prevent or limit usage of the app while the user is moving ?
 
 Requires clarification with Greencity
+
+## Privacy issue
+
+"Datenschutz"
+
+Requires clarification with Greencity
+
+## Bridges / tunnels
+
+Does Greencity have this information already ?
+
