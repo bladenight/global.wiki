@@ -6,6 +6,7 @@ You may also be interested in the [[Low priority requirements]].
   * Main audience: bladenight participants owning a smartphone
   * Keep support effort as low as possible on developers/organizer side
   * Localization: English and German
+
 ## Target platform/clients
   * Android phones >=2.2 (90% of Android market share)
   * iPhone iOS >= 5 (90% of iOS market share)
@@ -88,6 +89,7 @@ Code or concept could be reused from the Bladenight App. It's pretty simple thou
 
 ## Administration
   * Set active route to predefined route from mobile client
+
 ### Risks
 It requires to identify the administrators as such. How ?
   * User-independent master password, sent by the client either at the beginning of the data session, or for each admin command
