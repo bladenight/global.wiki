@@ -26,9 +26,13 @@ Display a map with:
 Potential map frameworks (we could support several): Google Maps, Openstreetmap [Mapsforge](https://code.google.com/p/mapsforge/)
 
 ### Risks
-No risk, feature is pretty straight-forward.
-
 For Mapsforge, we would have to create our own style sheet, because not many people like the default rendering.
+
+The automatic map positioning features are still to be clarified in details. Following use cases could be identified. They may require either continuous zooming (CZ) or continuous positioning (CP):
+  * UC1: Visualize myself (like in Google Maps) : CP, no CZ
+  * UC2: Visualize route : no CP, no CZ
+  * UC3: Visualize procession : CP, CZ
+  * UC4: Visualize friends : CZ, CP
 
 ### Code reuse
 We can reuse code from the both legacy apps, but it's not critical because it's very straight-forward.
@@ -54,6 +58,8 @@ We can reuse code from Olivier for Android, but it's not critical because it's v
 
 ### Risks
 Feature is straight-forward on the client, but the server will have to do the work reliably.
+
+This view is useful for admins/devs, and less for normal users. Therefore it could be an option ("expert mode") or a hidden feature.
 
 ### Code reuse
 We can reuse code from Olivier for Android, but it's not critical because it's very straight-forward.
