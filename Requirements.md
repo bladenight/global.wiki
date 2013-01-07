@@ -18,6 +18,7 @@ Display a map with:
     * Me
     * Route
     * Procession
+    * Friends
   * Auto zoom (e.g. follow automatically)
 
 ### Map framework
