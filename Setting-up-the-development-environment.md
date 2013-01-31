@@ -1,5 +1,3 @@
-**WORK IN PROGRESS !!!!**
-
 # Prerequisites
 
 You need the following tools:
