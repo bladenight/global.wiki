@@ -59,10 +59,10 @@ and copy one of the existing directory for your own usage. You can modify the fi
 
 Then:
 * Edit the Run Configuration
-* Add the following VM argument: `-Dbnserver.configuration=config/users/<your login>/bnserver.properties`
+* Add the following VM argument (not program argument !) : `-Dbnserver.configuration=config/users/<your login>/bnserver.properties`
 * Start again. The server should be up and running
 
-Open your browser, and open the following URL : http://localhost:8081/map.html
+Open your browser, and open the following URL : [http://localhost:8081/map.html](http://localhost:8081/map.html)
 
 You should see a Google Map with the route displayed in magenta.
 
@@ -73,3 +73,12 @@ You should see a Google Map with the route displayed in magenta.
 
 If your phone is connected via USB and recognized, the application will start on your phone. Otherwise it will start in the emulator.
 
+# Starting the replay client
+
+The replay client is able to replay a full bladenight. For that, it reads the log files produced during the last season, and simulates the different clients it finds. For each of them, it creates a new connection to the server, and sends the coordinates as found in the log entries.
+
+If you want to replay the last bladenight of the last season, call it with the following arguments:
+```
+--file bladenight-log-2012.log --fromtime "2012-09-10T21:05" --totime "2012-09-10T23:15" --timelapse 10
+```
+The last argument is the accelerator factor, because you probably don't want to wait 1h to see the participants reaching the finish line :)
