@@ -38,10 +38,6 @@ You can run the JUnit tests for bladenightapp-common:
 *     Run As
 *     JUnit Test
 
-Most tests shall pass, with 3 possible exceptions:
-* de.greencity.bladenightapp.routes.RouteTest fails under Windows 
-* de.greencity.bladenightapp.relationships.RelationshipsTest and de.greencity.bladenightapp.procession.MovingPointTest may fail due to timing issues
-
 # Starting the server
 
 * Right click on bladenightapp-server / Run As / Java application
