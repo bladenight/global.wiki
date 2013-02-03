@@ -15,7 +15,7 @@ You have to clone 5 different repositories and create the corresponding Eclipse 
 *     [bladenight/bladenightapp-common](https://github.com/bladenight/bladenightapp-common) : code shared between the client and the server
 *     [bladenight/bladenightapp-android](https://github.com/bladenight/bladenightapp-android) : the Android client
 *     [bladenight/bladenightapp-server](https://github.com/bladenight/bladenightapp-server) : the server, in Java
-*     [bladenight/bladenightapp-simulator](https://github.com/bladenight/bladenightapp-simulator) : client capable of simulating several clients and replaying an entire bladenight from the log files of the last season (2012)
+*     [bladenight/bladenightapp-replay](https://github.com/bladenight/bladenightapp-replay) : client capable of simulating several clients and replaying an entire bladenight from the log files of the last season (2012)
 *     [ocroquette/wampoc](https://github.com/ocroquette/wampoc) : a Java library implementing the [WAMP protocol](http://wamp.ws/).
 
 For each of them, follow these steps:
