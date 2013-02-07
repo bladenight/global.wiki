@@ -65,7 +65,7 @@ This view is useful for admins/devs, and less for normal users. Therefore it cou
 We can reuse code from Olivier for Android, but it's not critical because it's very straight-forward.
 
 ## Social features
-  * Add a friend. Possible media: in the app only; by SMS
+  * Add a friend. Possible media: orally; by SMS; by QR code
   * Find a friend ("Bob is 200m ahead of you")
 
 ### Risks
