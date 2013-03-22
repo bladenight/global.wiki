@@ -37,6 +37,11 @@ The automatic map positioning features are still to be clarified in details. Fol
 ### Code reuse
 We can reuse code from the both legacy apps, but it's not critical because it's very straight-forward.
 
+## Automatic service start
+
+It should be possible to have the tracking service automatically shortly before the event starts.
+
+
 ## Progress bar view
   * My position
   * My friends
