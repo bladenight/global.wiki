@@ -6,7 +6,6 @@
 * Selection view: Feedback when a button has been pressed
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
-* Selection view: Sort the events chronologically
 * Selection view: Add a timeline to visualize the position of the current events in the season
 * Selection view: Hide administration activity when relevant
 * "About": to implement
@@ -20,5 +19,7 @@
 * Social view: show head and tail with a nice design
 * Social view: add timeout/error handling for server commands
 
+Done:
+* Selection view: Sort the events chronologically
 
 
