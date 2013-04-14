@@ -3,8 +3,6 @@ Todo:
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
 * SqlLite DB for friends instead of JSON
 * Selection view: No traffic light for future events
-* Selection view: Grey out buttons if they are not relevant
-* Selection view: Feedback when a button has been pressed
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
 * Selection view: Add a timeline to visualize the position of the current events in the season
@@ -24,5 +22,7 @@ In work:
 
 Done:
 * Selection view: Sort the events chronologically
+* Selection view: Grey out buttons if they are not relevant
+* Selection view: Feedback when a button has been pressed
 
 
