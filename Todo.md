@@ -6,6 +6,7 @@ Todo:
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
 * Selection view: Add a timeline to visualize the position of the current events in the season
+* Selection view: Save route for offline use
 * General: move hardcoded strings to XML
 * General: translate all strings to german
 * Social view: show status (pending, active or deleted)
@@ -14,7 +15,6 @@ Todo:
 * Social view: add automatic update online mode
 * Social view: show head and tail with a nice design
 * Social view: add timeout/error handling for server commands
-
 In work:
 * None
 
