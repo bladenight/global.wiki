@@ -17,12 +17,13 @@ Todo:
 * Social view: add timeout/error handling for server commands
 
 In work:
-* "About": to implement
-* Admin view: allow to change the status
+* None
 
 Done:
 * Selection view: Sort the events chronologically
 * Selection view: Grey out buttons if they are not relevant
 * Selection view: Feedback when a button has been pressed
+* "About": to implement
+* Admin view: allow to change the status
 
 
