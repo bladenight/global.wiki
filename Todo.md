@@ -6,7 +6,6 @@ Todo:
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
 * Selection view: Add a timeline to visualize the position of the current events in the season
-* Selection view: Hide administration activity when relevant
 * General: move hardcoded strings to XML
 * General: translate all strings to german
 * Social view: show status (pending, active or deleted)
@@ -25,5 +24,6 @@ Done:
 * Selection view: Feedback when a button has been pressed
 * "About": to implement
 * Admin view: allow to change the status
+* Selection view: Hide administration activity when relevant
 
 
