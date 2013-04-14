@@ -15,6 +15,7 @@ Todo:
 * Social view: add automatic update online mode
 * Social view: show head and tail with a nice design
 * Social view: add timeout/error handling for server commands
+
 In work:
 * None
 
