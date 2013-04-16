@@ -8,6 +8,7 @@ Todo:
 * Selection view: Save route for offline use
 * General: move hardcoded strings to XML
 * General: translate all strings to german
+* General: fix problem(s) while rotating the phone
 * Social view: show status (pending, active or deleted)
 * Social view: remove BN count
 * Social view: add "reload" button for offline mode
