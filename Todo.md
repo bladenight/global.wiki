@@ -1,7 +1,6 @@
 Todo:
 * Map view: Friend color on the map view and in procession progress bar
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
-* SqlLite DB for friends instead of JSON
 * Selection view: No traffic light for future events
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
@@ -14,6 +13,8 @@ Todo:
 * Social view: add "reload" button for offline mode
 * Social view: add automatic update online mode
 * Social view: show head and tail with a nice design
+Lower prio:
+* SqlLite DB for friends instead of JSON
 * Social view: add timeout/error handling for server commands
 
 In work:
