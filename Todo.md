@@ -10,6 +10,7 @@ Todo:
 * General: translate all strings to german
 * General: fix problem(s) while rotating the phone
 * General: add status "online/offline" for the friends
+* General: add caching of the routes received from the server
 * Social view: show status (pending, active or deleted)
 * Social view: remove BN count
 * Social view: add "reload" button for offline mode
