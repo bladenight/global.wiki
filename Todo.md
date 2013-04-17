@@ -15,6 +15,7 @@ Todo:
 * Social view: add "reload" button for offline mode
 * Social view: add automatic update online mode
 * Social view: show head and tail with a nice design
+* Server: add persistence of relationships
 
 Lower prio:
 * SqlLite DB for friends instead of JSON
