@@ -10,6 +10,7 @@ Todo:
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
 * Social view: increase readability of the code (123456 -> 12 34 56)
+* Social view: set Android keyboard to numeric by default when entering the code
 
 In work:
 * Social view: show status (pending, active or deleted)
