@@ -11,13 +11,14 @@ Todo:
 * Selection view: fix bug that causes sometimes the view to be empty
 * Map view: real text size in the progress bar is currently depending on the resolution
 
-In work:
-* Social view: Find appropriate colors (dark blue is already used for the procession...) 
+In work: 
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
-* Selection view: Add a timeline to visualize the position of the current events in the season
+
 
 Done:
+* Selection view: Add a timeline to visualize the position of the current events in the season
+* Social view: Find appropriate colors (dark blue is already used for the procession...)
 * Map view: Use friend color in the procession progress bar
 * Map view: Use friend color on the map
 * Selection view: Sort the events chronologically
