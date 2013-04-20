@@ -6,7 +6,6 @@ Todo:
 * General: move hardcoded strings to XML
 * General: translate all strings to german
 * General: fix problem(s) while rotating the phone
-* General: add caching of the routes received from the server
 * Social view: show head and tail with a nice design
 * Social view: add confirmation dialog before deleting a friend
 
@@ -28,6 +27,7 @@ Done:
 * Social view: add "reload" button for offline mode
 * Social view: add automatic update online mode
 * General: add deletion of friends from client on the server
+* General: add caching of the routes received from the server
 
 
 Low prio:
