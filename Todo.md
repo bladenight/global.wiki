@@ -9,6 +9,7 @@ Todo:
 * Social view: show head and tail with a nice design
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
+* Social view: increase readability of the code (123456 -> 12 34 56)
 
 In work:
 * Social view: show status (pending, active or deleted)
