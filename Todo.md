@@ -35,3 +35,4 @@ Low prio:
 * SqlLite DB for friends instead of JSON
 * Social view: add timeout/error handling for server commands
 * Global: Notify server when stopping tracking service
+* Global: Use JsonCacheAccess in Friends() instead of preferences
