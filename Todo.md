@@ -1,9 +1,7 @@
 Todo:
-* Map View: procession make positions broader
 * General: move hard-coded strings to XML
 * General: translate all strings to german
 * General: fix problem(s) while rotating the phone
-* Social view: show head and tail with a nice design
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
 * Selection view: display number of participants for past events
@@ -36,6 +34,7 @@ Done:
 * General: add caching of the routes received from the server
 * Social view: set Android keyboard to numeric by default when entering the code
 * Social view: increase readability of the code (123456 -> 12 34 56)
+* Map View: make friend positions broader in progress bar
 
 
 Low prio:
@@ -46,3 +45,4 @@ Low prio:
 * Social view: add timeout/error handling for server commands
 * Global: Notify server when stopping tracking service
 * Global: Use JsonCacheAccess in Friends() instead of preferences
+* Social view: show head and tail with a nice design
