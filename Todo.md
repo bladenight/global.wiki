@@ -12,7 +12,6 @@ In work:
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
 * Selection view: Add a timeline to visualize the position of the current events in the season
-* Social view: increase readability of the code (123456 -> 12 34 56)
 
 Done:
 * Map view: Use friend color in the procession progress bar
@@ -31,6 +30,7 @@ Done:
 * General: add deletion of friends from client on the server
 * General: add caching of the routes received from the server
 * Social view: set Android keyboard to numeric by default when entering the code
+* Social view: increase readability of the code (123456 -> 12 34 56)
 
 
 Low prio:
