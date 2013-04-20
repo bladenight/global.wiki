@@ -14,7 +14,6 @@ In work:
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
 * Selection view: Add a timeline to visualize the position of the current events in the season
-* Social view: set Android keyboard to numeric by default when entering the code
 
 Done:
 * Map view: Use friend color on the map
@@ -31,6 +30,7 @@ Done:
 * Social view: add automatic update online mode
 * General: add deletion of friends from client on the server
 * General: add caching of the routes received from the server
+* Social view: set Android keyboard to numeric by default when entering the code
 
 
 Low prio:
