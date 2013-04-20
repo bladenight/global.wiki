@@ -1,5 +1,6 @@
 Todo:
-* Map view: Friend color on the map view and in procession progress bar
+* Map view: Use friend color on the map
+* Map view: Use friend color in the procession progress bar
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
 * Selection view: No traffic light for future events
 * General: move hardcoded strings to XML
