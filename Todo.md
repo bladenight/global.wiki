@@ -7,7 +7,7 @@ Todo:
 * General: fix problem(s) while rotating the phone
 * General: add caching of the routes received from the server
 * Social view: show head and tail with a nice design
-* General: add deletion of friends from client on the server
+* Social view: add confirmation dialog before deleting a friend
 
 In work:
 * Social view: show status (pending, active or deleted)
@@ -26,6 +26,7 @@ Done:
 * Social view: remove BN count
 * Social view: add "reload" button for offline mode
 * Social view: add automatic update online mode
+* General: add deletion of friends from client on the server
 
 
 Low prio:
