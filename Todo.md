@@ -8,6 +8,7 @@ Todo:
 * General: fix problem(s) while rotating the phone
 * Social view: show head and tail with a nice design
 * Social view: add confirmation dialog before deleting a friend
+* Social view: proper handling of code timeout
 
 In work:
 * Social view: show status (pending, active or deleted)
