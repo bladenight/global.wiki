@@ -9,6 +9,7 @@ Todo:
 * Social view: proper handling of code timeout
 * Selection view: display number of participants for past events
 * Selection view: fix bug that causes sometimes the view to be empty
+* Map view: real text size in the progress bar is currently depending on the resolution
 
 In work:
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
