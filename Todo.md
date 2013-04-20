@@ -9,7 +9,6 @@ Todo:
 * Map view: real text size in the progress bar is currently depending on the resolution
 
 In work: 
-* Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
 
 
@@ -35,6 +34,7 @@ Done:
 * Social view: set Android keyboard to numeric by default when entering the code
 * Social view: increase readability of the code (123456 -> 12 34 56)
 * Map View: make friend positions broader in progress bar
+* Social view: show status (pending, active or deleted)
 
 
 Low prio:
