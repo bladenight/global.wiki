@@ -8,13 +8,13 @@ Todo:
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
 * Social view: increase readability of the code (123456 -> 12 34 56)
-* Social view: set Android keyboard to numeric by default when entering the code
 
 In work:
 * Map view: Use friend color in the procession progress bar
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
 * Selection view: Add a timeline to visualize the position of the current events in the season
+* Social view: set Android keyboard to numeric by default when entering the code
 
 Done:
 * Map view: Use friend color on the map
