@@ -7,13 +7,13 @@ Todo:
 * Social view: show head and tail with a nice design
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
-* Social view: increase readability of the code (123456 -> 12 34 56)
 
 In work:
 * Map view: Use friend color in the procession progress bar
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
 * Selection view: Add a timeline to visualize the position of the current events in the season
+* Social view: increase readability of the code (123456 -> 12 34 56)
 
 Done:
 * Map view: Use friend color on the map
