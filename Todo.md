@@ -2,7 +2,6 @@ Todo:
 * Map view: Friend color on the map view and in procession progress bar
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
 * Selection view: No traffic light for future events
-* Selection view: Add a timeline to visualize the position of the current events in the season
 * General: move hardcoded strings to XML
 * General: translate all strings to german
 * General: fix problem(s) while rotating the phone
@@ -13,6 +12,7 @@ Todo:
 In work:
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
+* Selection view: Add a timeline to visualize the position of the current events in the season
 
 Done:
 * Selection view: Sort the events chronologically
