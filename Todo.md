@@ -8,6 +8,7 @@ Todo:
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
 * Selection view: display number of participants for past events
+* Selection view: fix bug that causes sometimes the view to be empty
 
 In work:
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
