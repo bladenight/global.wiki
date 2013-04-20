@@ -1,6 +1,4 @@
 Todo:
-* Map view: Use friend color on the map
-* Map view: Use friend color in the procession progress bar
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
 * Selection view: No traffic light for future events
 * General: move hardcoded strings to XML
@@ -13,11 +11,13 @@ Todo:
 * Social view: set Android keyboard to numeric by default when entering the code
 
 In work:
+* Map view: Use friend color in the procession progress bar
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
 * Selection view: Add a timeline to visualize the position of the current events in the season
 
 Done:
+* Map view: Use friend color on the map
 * Selection view: Sort the events chronologically
 * Selection view: Grey out buttons if they are not relevant
 * Selection view: Feedback when a button has been pressed
