@@ -1,5 +1,4 @@
 Todo:
-* Social view: Find appropriate colors (dark blue is already used for the procession...) 
 * Selection view: No traffic light for future events
 * General: move hardcoded strings to XML
 * General: translate all strings to german
@@ -9,13 +8,14 @@ Todo:
 * Social view: proper handling of code timeout
 
 In work:
-* Map view: Use friend color in the procession progress bar
+* Social view: Find appropriate colors (dark blue is already used for the procession...) 
 * Social view: show status (pending, active or deleted)
 * General: add status "online/offline" for the friends
 * Selection view: Add a timeline to visualize the position of the current events in the season
 * Social view: increase readability of the code (123456 -> 12 34 56)
 
 Done:
+* Map view: Use friend color in the procession progress bar
 * Map view: Use friend color on the map
 * Selection view: Sort the events chronologically
 * Selection view: Grey out buttons if they are not relevant
@@ -34,6 +34,7 @@ Done:
 
 
 Low prio:
+* Map View: change zoom when click on procession bar
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
 * SqlLite DB for friends instead of JSON
