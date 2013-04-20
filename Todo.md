@@ -9,7 +9,7 @@ Todo:
 * Map view: real text size in the progress bar is currently depending on the resolution
 
 In work: 
-* General: add status "online/offline" for the friends
+* None
 
 
 Done:
