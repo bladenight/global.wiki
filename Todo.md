@@ -1,12 +1,13 @@
 Todo:
 * Map View: procession make positions broader
 * Selection view: No traffic light for future events
-* General: move hardcoded strings to XML
+* General: move hard-coded strings to XML
 * General: translate all strings to german
 * General: fix problem(s) while rotating the phone
 * Social view: show head and tail with a nice design
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
+* Selection view: display number of participants for past events
 
 In work:
 * Social view: Find appropriate colors (dark blue is already used for the procession...) 
