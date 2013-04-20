@@ -1,4 +1,5 @@
 Todo:
+* Map View: procession make positions broader
 * Selection view: No traffic light for future events
 * General: move hardcoded strings to XML
 * General: translate all strings to german
