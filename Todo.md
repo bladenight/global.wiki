@@ -12,6 +12,7 @@ Todo:
 * General: deploy server and adapt client to connect
 * General: implement initial handshake between client and server
 * Server: include date in log entries
+* Social view: fix bug in the display of the code (dots "." instead of spaces)
 
 In work: 
 * None
