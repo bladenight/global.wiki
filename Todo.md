@@ -9,6 +9,7 @@ Todo:
 * Map view: real text size in the progress bar is currently depending on the resolution
 * General: warn or force user to install new client version
 * General: find a way to have both productive and development versions on a phone
+* General: deploy server and adapt client to connect
 
 In work: 
 * None
