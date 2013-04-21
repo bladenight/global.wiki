@@ -10,6 +10,7 @@ Todo:
 * General: warn or force user to install new client version
 * General: find a way to have both productive and development versions on a phone
 * General: deploy server and adapt client to connect
+* General: implement initial handshake between client and server
 
 In work: 
 * None
