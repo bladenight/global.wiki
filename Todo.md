@@ -11,7 +11,6 @@ Todo:
 * General: find a way to have both productive and development versions on a phone
 * General: deploy server and adapt client to connect
 * General: implement initial handshake between client and server
-* Server: include date in log entries
 * Social view: fix bug in the display of the code (dots "." instead of spaces depending on the locale)
 
 In work: 
@@ -41,6 +40,7 @@ Done:
 * Social view: increase readability of the code (123456 -> 12 34 56)
 * Map View: make friend positions broader in progress bar
 * Social view: show status (pending, active or deleted)
+* Server: include date in log entries
 
 
 Low prio:
