@@ -10,6 +10,7 @@ Todo:
 * General: implement initial handshake between client and server
 * Social view: fix bug in the display of the code (dots "." instead of spaces depending on the locale)
 * General: make it possible to download map file from server over SSL
+* General: add possibility for admins to specify the server URL
 
 In work: 
 * None
