@@ -12,6 +12,7 @@ Todo:
 * General: deploy server and adapt client to connect
 * General: implement initial handshake between client and server
 * Social view: fix bug in the display of the code (dots "." instead of spaces depending on the locale)
+* General: make it possible to download map file from server over SSL
 
 In work: 
 * None
