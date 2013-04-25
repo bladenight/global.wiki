@@ -4,11 +4,9 @@ Todo:
 * General: fix problem(s) while rotating the phone
 * Social view: add confirmation dialog before deleting a friend
 * Social view: proper handling of code timeout
-* Selection view: fix bug that causes sometimes the view to be empty
 * Map view: real text size in the progress bar is currently depending on the resolution
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
-* Social view: fix bug in the display of the code (dots "." instead of spaces depending on the locale)
 * General: make it possible to download map file from server over SSL
 * General: add possibility for admins to specify the server URL
 
@@ -43,6 +41,9 @@ Done:
 * Selection view: display number of participants for past events
 * General: find a way to have both productive and development versions on a phone
 * General: deploy server and adapt client to connect
+* Selection view: fix bug that causes sometimes the view to be empty
+* Social view: fix bug in the display of the code (dots "." instead of spaces depending on the locale)
+
 
 
 Low prio:
