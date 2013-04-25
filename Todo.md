@@ -8,6 +8,7 @@ Todo:
 * General: implement initial handshake between client and server
 * General: make it possible to download map file from server over SSL
 * General: add possibility for admins to specify the server URL
+* Reduce logging
 
 In work: 
 * None
