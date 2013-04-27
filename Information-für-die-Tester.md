@@ -17,4 +17,5 @@ Die App wird ehrenamtlich von Benjamin Ükermann und Olivier Croquette für Gree
 Die Applikation heißt "AOK Blade Night" und kann [aus dem Google Play Store](https://play.google.com/store/apps/details?id=de.greencity.bladenightapp.android) herunterladen werden.
 
 # Hauptseite
+Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
 
