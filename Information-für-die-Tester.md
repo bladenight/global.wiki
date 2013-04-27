@@ -69,14 +69,13 @@ Die Eigenschaften der eigenen Freunde können beim drauf klicken angepasst werde
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
 
-# Ergebnisse
+# Formular
 
 ***
 Bitte:
 * diesen Formular in einer Email kopieren
 * ihn ausfüllen
 * an ocroquette@free.fr zuschicken
-
 ***
 ## Grundfunktionen
 * Applikation kann installiert werden : JA / NEIN
