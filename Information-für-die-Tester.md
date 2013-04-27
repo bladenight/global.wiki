@@ -23,7 +23,11 @@ Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
 
 ![Next event](https://github.com/bladenight/global/raw/master/screenshots/selection-next-event.png)
 
-Die erste Taste ermöglicht es, die Strecke auf der Karte anzuschauen, bzw. die Blade Night zu beobachten. Die zweite ist nur für den nächsten Termin aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert und an den Server geschickt, der sie für die Lokalisierung des Zuges bewerten wird, und gegebenenfalls an die Freunde weiterleiten (s. unten).
+Die erste Taste ermöglicht es, die Strecke auf der Karte anzuschauen, bzw. die Blade Night zu beobachten.
+
+Die zweite ist nur für den nächsten Termin aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert und an den Server geschickt, der sie für die Lokalisierung des Zuges bewerten wird, und gegebenenfalls an die Freunde weiterleiten (s. unten).
+
+Die dritte Taste wird in der Zukunft den Zugriff zu den Statistiken ermöglichen.
 
 Die Navigation zwischen den Terminen erfolgt durch wischen oder klicken auf den Pfeilen.
 
@@ -64,3 +68,29 @@ Dies kann schon mit der aktuellen Version der Applikation getestet werden. Spät
 Die Eigenschaften der eigenen Freunde können beim drauf klicken angepasst werden:
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
+
+# Ergebnisse
+
+Bitte:
+* diesen Formular in einer Email kopieren
+* ihn ausfüllen
+* an ocroquette@free.fr zuschicken
+
+## Grundfunktionen
+* Applikation kann installiert werden : JA / NEIN
+* Applikation startet : JA / NEIN
+* Termine werden angezeigt : JA / NEIN
+
+Kommentare/Anmerkung/Verbesserungsvorschläge:
+
+## Karte
+* Kartenmaterial wird erfolgreich heruntergeladen : JA / NEIN
+* Karte wird angezeigt : JA / NEIN
+* Strecke wird angezeigt : JA / NEIN
+* Streckenlänge wird in dem Balken für den nächsten Termin angezeigt : JA / NEIN
+
+## Freunde
+* Einladung funktioniert, Code wird angezeigt : JA / NEIN
+* Einladung kann bestätigt werden : JA / NEIN
+* Freund kann editiert werden : JA / NEIN
+
