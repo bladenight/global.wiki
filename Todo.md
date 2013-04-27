@@ -3,6 +3,7 @@ Todo:
 * Map view: real text size in the progress bar is currently depending on the resolution (Ben)
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
+* Social view: sort users correctly when there is no RealtimeData available
 * Admin: sort routes by name
 * Reduce logging
 * Tester documentation
