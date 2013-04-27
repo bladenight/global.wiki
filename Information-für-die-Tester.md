@@ -52,12 +52,15 @@ Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet
 * Andi klickt auf dem "+"
 * Andi selektiert "Freund einladen"
 * Ein Code wird angezeigt, zum Beispiel 123456
-* Andi gibt den Code mündlich an Esther weiter
+* Andi gibt den Code an Esther weiter (zum Beispiel mündlich)
 * Esther klickt auf dem "+"
 * Esther klick auf "Freund bestätigen"
 * Esther gibt den Code ein
 * Fertig !
 Ab dem Zeitpunkt können Esther und Andi sich gegenseitig in der App sehen.
 
-Dies kann schon mit der aktuellen Version der Applikation getestet werden.
+Dies kann schon mit der aktuellen Version der Applikation getestet werden. Später wird die App auch in der Lage, den Code komfortabler zu schicken (per SMS...).
 
+Die Eigenschaften der eigenen Freunde können beim drauf klicken angepasst werden:
+
+![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
