@@ -69,6 +69,8 @@ Die Eigenschaften der eigenen Freunde können beim drauf klicken angepasst werde
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
 
+Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder derInline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen.
+
 # Formular
 
 ***
@@ -76,6 +78,9 @@ Bitte:
 * diesen Formular in einer Email kopieren
 * ihn ausfüllen
 * an ocroquette@free.fr zuschicken
+
+Falls bestimmte Funtkionen nicht gestestet werden können (z.B. Freunde), einfach die entsprechenden Einträge des Formulars löschen.
+
 ***
 
 ## Grundfunktionen
@@ -96,6 +101,7 @@ Bitte:
 * Einladung funktioniert, Code wird angezeigt : JA / NEIN
 * Einladung kann bestätigt werden : JA / NEIN
 * Freund kann editiert werden : JA / NEIN
+* Freund wird auf der Karte angezeigt (Tracking muss aktiviert sein) : JA / NEIN
 
 ## Allgemeine Informationen
 
