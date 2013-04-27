@@ -6,7 +6,6 @@ Todo:
 * General: make it possible to download map file from server over SSL
 * General: add possibility for admins to specify the server URL
 * Reduce logging
-* Admin: allow to change the status/route several times in a row
 
 In work: 
 * General: move hard-coded strings to XML
@@ -57,3 +56,4 @@ Low prio:
 * Social view: show head and tail with a nice design
 * General: send position accuracy to server and dispatch to friends
 * Map view: use marker color also for the accuracy circle
+* Admin: allow to change the status/route several times in a row
