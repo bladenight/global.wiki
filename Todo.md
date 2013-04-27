@@ -4,6 +4,8 @@ Todo:
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
 * Reduce logging
+* Tester documentation
+* User documentation
 
 In work: 
 * General: move hard-coded strings to XML
