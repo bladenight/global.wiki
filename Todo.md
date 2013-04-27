@@ -1,8 +1,5 @@
 Todo:
-* General: move hard-coded strings to XML
-* General: translate all strings to german
 * General: fix problem(s) while rotating the phone
-* Social view: add confirmation dialog before deleting a friend
 * Map view: real text size in the progress bar is currently depending on the resolution
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
@@ -11,7 +8,9 @@ Todo:
 * Reduce logging
 
 In work: 
-* None
+* General: move hard-coded strings to XML
+* General: translate all strings to german
+* Social view: add confirmation dialog before deleting a friend
 
 
 Done:
