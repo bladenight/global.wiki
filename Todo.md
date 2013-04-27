@@ -1,5 +1,4 @@
 Todo:
-* General: fix problem(s) while rotating the phone (Ben)
 * Map view: real text size in the progress bar is currently depending on the resolution (Ben)
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
@@ -20,6 +19,7 @@ Todo:
 In work: 
 
 Done:
+* General: fix problem(s) while rotating the phone -> rotation disabled
 * General: move hard-coded strings to XML
 * General: translate all strings to german
 * Social view: add confirmation dialog before deleting a friend
