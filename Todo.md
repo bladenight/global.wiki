@@ -3,7 +3,6 @@ Todo:
 * Map view: real text size in the progress bar is currently depending on the resolution
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
-* General: make it possible to download map file from server over SSL
 * General: add possibility for admins to specify the server URL
 * Reduce logging
 
@@ -44,7 +43,7 @@ Done:
 * Social view: proper handling of code timeout
 * General: send position accuracy to server and dispatch to friends
 * Map view: use marker color also for the accuracy circle
-
+* General: make it possible to download map file from server over SSL
 
 
 Low prio:
