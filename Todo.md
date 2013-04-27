@@ -1,9 +1,8 @@
 Todo:
-* General: fix problem(s) while rotating the phone
-* Map view: real text size in the progress bar is currently depending on the resolution
+* General: fix problem(s) while rotating the phone (Ben)
+* Map view: real text size in the progress bar is currently depending on the resolution (Ben)
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
-* General: add possibility for admins to specify the server URL
 * Reduce logging
 
 In work: 
@@ -56,3 +55,4 @@ Low prio:
 * Global: Use JsonCacheAccess in Friends() instead of preferences
 * Social view: show head and tail with a nice design
 * Admin: allow to change the status/route several times in a row
+* General: add possibility for admins to specify the server URL
