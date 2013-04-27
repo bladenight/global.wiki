@@ -33,7 +33,7 @@ Die Navigation zwischen den Terminen erfolgt durch wischen oder klicken auf den 
 
 ![Future event](https://github.com/bladenight/global/raw/master/screenshots/selection-future-event.png)
 
-Das erste Mal, dass ein Karte angezeigt wird, wird das Kartenmaterial heruntergeladen.
+Das erste Mal, dass eine Karte angezeigt wird, wird das Kartenmaterial heruntergeladen.
 
 ![Map download](https://github.com/bladenight/global/raw/master/screenshots/map-download.png)
 
