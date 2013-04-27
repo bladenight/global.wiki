@@ -12,9 +12,11 @@ Diese Seite richtet sich an alle, die die App vor dem Start testen wollen. Ein F
 
 Die App wird ehrenamtlich von Benjamin Ükermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, geschrieben.
 
-# Installation 
+# Hinweise
 
 Die Applikation heißt "AOK Blade Night" und kann [aus dem Google Play Store](https://play.google.com/store/apps/details?id=de.greencity.bladenightapp.android) herunterladen werden.
+
+Zum testen sollte das Wifi deaktiviert werden, so dass das Handy das Mobilnetz verwendet. So sind die Bedingungen realistischer, da die Applikation typischerweise "im Feld" angewendet wird.
 
 # Hauptseite
 Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
@@ -27,5 +29,14 @@ Die Navigation zwischen den Terminen erfolgt durch wischen oder klicken auf den 
 
 ![Future event](https://github.com/bladenight/global/raw/master/screenshots/selection-future-event.png)
 
+Das erste Mal, dass ein Karte angezeigt wird, wird das Kartenmaterial heruntergeladen.
 
 ![Map download](https://github.com/bladenight/global/raw/master/screenshots/map-download.png)
+
+Dann erscheint die Strecke auf der Karte:
+
+![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-route.png)
+
+Während der Bladenight sieht die Anzeige dann so aus. Leider kann sie derzeit nicht getestet werden:
+
+![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-live.png)
