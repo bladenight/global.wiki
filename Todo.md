@@ -5,6 +5,7 @@ Todo:
 * General: implement initial handshake between client and server
 * General: add PARTIAL_WAKE_LOCK
 * Social view: sort users correctly when there is no RealtimeData available
+* Map view: implement time out of the displayed information
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Admin: sort routes by name
 * Reduce logging
