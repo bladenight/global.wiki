@@ -47,3 +47,17 @@ Die Punkte auf der Karten und die Striche auf dem Balken stellen Freunde dar.
 Freunde können auf der Freunde Seite bearbeitet werden:
 
 ![Friends overview](https://github.com/bladenight/global/raw/master/screenshots/friends-overview.png)
+
+Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet dafür keine Benutzernamen, Passwörter oder ähnliches, sondern einen Code. Wenn Andi Esther als Blade Night Freundin hinzufügen will, sehen die Schritte so aus:
+* Andi klickt auf dem "+"
+* Andi selektiert "Freund einladen"
+* Ein Code wird angezeigt, zum Beispiel 123456
+* Andi gibt den Code mündlich an Esther weiter
+* Esther klickt auf dem "+"
+* Esther klick auf "Freund bestätigen"
+* Esther gibt den Code ein
+* Fertig !
+Ab dem Zeitpunkt können Esther und Andi sich gegenseitig in der App sehen.
+
+Dies kann schon mit der aktuellen Version der Applikation getestet werden.
+
