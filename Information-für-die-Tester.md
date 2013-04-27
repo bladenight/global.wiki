@@ -52,7 +52,7 @@ Freunde können auf der Freunde Seite bearbeitet werden:
 
 ![Friends overview](https://github.com/bladenight/global/raw/master/screenshots/friends-overview.png)
 
-Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet dafür keine Benutzernamen, Passwörter oder ähnliches, sondern einen Code. Wenn Andi Esther als Blade Night Freundin hinzufügen will, sehen die Schritte so aus:
+Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet dafür keine Benutzernamen, Passwörter oder ähnliches, sondern einen Code. Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte so aus:
 * Andi klickt auf dem "+"
 * Andi selektiert "Freund einladen"
 * Ein Code wird angezeigt, zum Beispiel 123456
@@ -63,13 +63,13 @@ Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet
 * Fertig !
 Ab dem Zeitpunkt können Esther und Andi sich gegenseitig in der App sehen.
 
-Dies kann schon mit der aktuellen Version der Applikation getestet werden. Später wird die App auch in der Lage, den Code komfortabler zu schicken (per SMS...).
+Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen.
 
-Die Eigenschaften der eigenen Freunde können beim drauf klicken angepasst werden:
+Später wird die App auch in der Lage, den Code komfortabler zu schicken (per SMS...).
+
+Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende Zeile angepasst werden:
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
-
-Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder derInline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen.
 
 # Formular
 
