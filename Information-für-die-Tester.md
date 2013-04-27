@@ -72,12 +72,12 @@ Die Eigenschaften der eigenen Freunde können beim drauf klicken angepasst werde
 # Ergebnisse
 
 ***
-***
 Bitte:
 * diesen Formular in einer Email kopieren
 * ihn ausfüllen
 * an ocroquette@free.fr zuschicken
 
+***
 ## Grundfunktionen
 * Applikation kann installiert werden : JA / NEIN
 * Applikation startet : JA / NEIN
@@ -102,7 +102,6 @@ Bitte:
 Kommentare/Anmerkung/Verbesserungsvorschläge:
 
 ***
-***
-
 Danke für Deine Hilfe !
+***
 
