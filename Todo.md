@@ -11,10 +11,9 @@ Todo:
 In work: 
 * General: move hard-coded strings to XML
 * General: translate all strings to german
-* Social view: add confirmation dialog before deleting a friend
-
 
 Done:
+* Social view: add confirmation dialog before deleting a friend
 * Selection view: No traffic light for future events
 * Selection view: Add a timeline to visualize the position of the current events in the season
 * Social view: Find appropriate colors (dark blue is already used for the procession...)
