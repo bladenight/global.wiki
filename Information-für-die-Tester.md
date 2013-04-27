@@ -94,3 +94,7 @@ Kommentare/Anmerkung/Verbesserungsvorschläge:
 * Einladung kann bestätigt werden : JA / NEIN
 * Freund kann editiert werden : JA / NEIN
 
+## Allgemeine Informationen
+* Handy Modell : 
+* Android Version (falls bekannt) :
+* Handy Provider (O2...) : 
