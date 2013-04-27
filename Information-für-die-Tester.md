@@ -46,7 +46,7 @@ Während der Bladenight sieht die Anzeige dann so aus. Leider kann sie derzeit n
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-live.png)
 
 Der Balken oben gibt eine Übersicht über die Position des Zuges (dunkelgrün) auf der Strecke (hell grün).
-Die Punkte auf der Karten und die Striche auf dem Balken stellen Freunde dar.
+Die Punkte auf der Karte und die Striche auf dem Balken stellen Freunde dar.
 
 Freunde können auf der Freunde Seite bearbeitet werden:
 
