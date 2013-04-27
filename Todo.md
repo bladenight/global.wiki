@@ -4,6 +4,7 @@ Todo:
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
 * Social view: sort users correctly when there is no RealtimeData available
+* Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Admin: sort routes by name
 * Reduce logging
 * Tester documentation
