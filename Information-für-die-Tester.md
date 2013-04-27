@@ -77,23 +77,28 @@ Bitte:
 * ihn ausfüllen
 * an ocroquette@free.fr zuschicken
 ***
+
 ## Grundfunktionen
+
 * Applikation kann installiert werden : JA / NEIN
 * Applikation startet : JA / NEIN
 * Termine werden angezeigt : JA / NEIN
 
 ## Karte
+
 * Kartenmaterial wird erfolgreich heruntergeladen : JA / NEIN
 * Karte wird angezeigt : JA / NEIN
 * Strecke wird angezeigt : JA / NEIN
 * Streckenlänge wird in dem Balken für den nächsten Termin angezeigt : JA / NEIN
 
 ## Freunde
+
 * Einladung funktioniert, Code wird angezeigt : JA / NEIN
 * Einladung kann bestätigt werden : JA / NEIN
 * Freund kann editiert werden : JA / NEIN
 
 ## Allgemeine Informationen
+
 * Handy Modell : 
 * Android Version (falls bekannt) :
 * Handy Provider (O2...) : 
