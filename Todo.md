@@ -9,8 +9,8 @@ Todo:
 * Admin: sort routes by name
 * Reduce logging
 * Tester documentation
-** Map download
-** Add friends
+ * Map download
+ * Add friends
 * User documentation
 * Bug: social -> confirm friend -> send (without having touched the code field) -> crash
 * switch from social live to action live does not working properly (e.g. own location is lost)
