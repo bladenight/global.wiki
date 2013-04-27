@@ -13,12 +13,15 @@ Todo:
 ** Map download
 ** Add friends
 * User documentation
+* Bug: social -> confirm friend -> send (without having touched the code field) -> crash
+* switch from social live to action live does not working properly (e.g. own location is lost)
+* Better design for social live (no edit for head and tail, no name change for me) (Ben) 
 
 In work: 
-* General: move hard-coded strings to XML
-* General: translate all strings to german
 
 Done:
+* General: move hard-coded strings to XML
+* General: translate all strings to german
 * Social view: add confirmation dialog before deleting a friend
 * Selection view: No traffic light for future events
 * Selection view: Add a timeline to visualize the position of the current events in the season
