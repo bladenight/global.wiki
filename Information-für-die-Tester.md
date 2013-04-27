@@ -41,7 +41,7 @@ Dann erscheint die Strecke auf der Karte:
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-route.png)
 
-Während der Bladenight sieht die Anzeige dann so aus. Leider kann sie derzeit nicht getestet werden.
+Während der Bladenight sieht die Anzeige dann so aus. Leider kann sie derzeit nur während der Veranstaltung getestet werden.
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-live.png)
 
