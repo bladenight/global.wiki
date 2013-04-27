@@ -5,6 +5,8 @@ Todo:
 * General: implement initial handshake between client and server
 * Reduce logging
 * Tester documentation
+** Map download
+** Add friends
 * User documentation
 
 In work: 
