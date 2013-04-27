@@ -37,6 +37,13 @@ Dann erscheint die Strecke auf der Karte:
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-route.png)
 
-Während der Bladenight sieht die Anzeige dann so aus. Leider kann sie derzeit nicht getestet werden:
+Während der Bladenight sieht die Anzeige dann so aus. Leider kann sie derzeit nicht getestet werden.
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-live.png)
+
+Der Balken oben gibt eine Übersicht über die Position des Zuges (dunkelgrün) auf der Strecke (hell grün).
+Die Punkte auf der Karten und die Striche auf dem Balken stellen Freunde dar.
+
+Freunde können auf der Freunde Seite bearbeitet werden:
+
+![Friends overview](https://github.com/bladenight/global/raw/master/screenshots/friends-overview.png)
