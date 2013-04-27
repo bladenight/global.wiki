@@ -71,6 +71,8 @@ Die Eigenschaften der eigenen Freunde können beim drauf klicken angepasst werde
 
 # Ergebnisse
 
+***
+***
 Bitte:
 * diesen Formular in einer Email kopieren
 * ihn ausfüllen
@@ -80,8 +82,6 @@ Bitte:
 * Applikation kann installiert werden : JA / NEIN
 * Applikation startet : JA / NEIN
 * Termine werden angezeigt : JA / NEIN
-
-Kommentare/Anmerkung/Verbesserungsvorschläge:
 
 ## Karte
 * Kartenmaterial wird erfolgreich heruntergeladen : JA / NEIN
@@ -98,3 +98,11 @@ Kommentare/Anmerkung/Verbesserungsvorschläge:
 * Handy Modell : 
 * Android Version (falls bekannt) :
 * Handy Provider (O2...) : 
+
+Kommentare/Anmerkung/Verbesserungsvorschläge:
+
+***
+***
+
+Danke für Deine Hilfe !
+
