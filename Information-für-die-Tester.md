@@ -8,7 +8,7 @@ Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 * Live Anzeige der eigenen Position auf der Strecke und innerhalb des Zuges
 * Freunde hinzufügen und Live verfolgen
 
-Diese Seite richtet sich an alle, die die App vor dem Start testen wollen. Ein Formular befindet sich am Ende dieser Seite um die Ergebnisse uns zu schicken.
+Diese Seite richtet sich an alle, die die App vor dem Start testen wollen. Ein Formular befindet sich am Ende dieser Seite um uns die Ergebnisse zu schicken.
 
 Die App wird ehrenamtlich von Benjamin Ükermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, geschrieben.
 
