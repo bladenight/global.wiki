@@ -42,6 +42,8 @@ Done:
 * Selection view: fix bug that causes sometimes the view to be empty
 * Social view: fix bug in the display of the code (dots "." instead of spaces depending on the locale)
 * Social view: proper handling of code timeout
+* General: send position accuracy to server and dispatch to friends
+* Map view: use marker color also for the accuracy circle
 
 
 
@@ -54,6 +56,4 @@ Low prio:
 * Global: Notify server when stopping tracking service
 * Global: Use JsonCacheAccess in Friends() instead of preferences
 * Social view: show head and tail with a nice design
-* General: send position accuracy to server and dispatch to friends
-* Map view: use marker color also for the accuracy circle
 * Admin: allow to change the status/route several times in a row
