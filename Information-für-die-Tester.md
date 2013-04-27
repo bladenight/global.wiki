@@ -19,3 +19,13 @@ Die Applikation heißt "AOK Blade Night" und kann [aus dem Google Play Store](ht
 # Hauptseite
 Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
 
+![Next event](https://github.com/bladenight/global/raw/master/screenshots/selection-next-event.png)
+
+Die erste Taste ermöglicht es, die Strecke auf der Karte anzuschauen, bzw. die Blade Night zu beobachten. Die zweite ist nur für den nächsten Termin aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert und an den Server geschickt, der sie für die Lokalisierung des Zuges bewerten wird, und gegebenenfalls an die Freunde weiterleiten (s. unten).
+
+Die Navigation zwischen den Terminen erfolgt durch wischen oder klicken auf den Pfeilen.
+
+![Future event](https://github.com/bladenight/global/raw/master/screenshots/selection-future-event.png)
+
+
+![Map download](https://github.com/bladenight/global/raw/master/screenshots/map-download.png)
