@@ -6,11 +6,7 @@ Todo:
 * Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
 * Map view: implement time out of the displayed information
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
-* Admin: sort routes by name
 * Reduce logging
-* Tester documentation
- * Map download
- * Add friends
 * User documentation
 * Bug: social -> confirm friend -> send (without having touched the code field) -> crash
 * switch from social live to action live does not working properly (e.g. own location is lost)
@@ -60,6 +56,10 @@ Done:
 * General: send position accuracy to server and dispatch to friends
 * Map view: use marker color also for the accuracy circle
 * General: make it possible to download map file from server over SSL
+* Admin: sort routes by name
+* Tester documentation
+ * Map download
+ * Add friends
 
 
 Low prio:
