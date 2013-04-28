@@ -16,6 +16,7 @@ Todo:
 * switch from social live to action live does not working properly (e.g. own location is lost)
 * Better design for social live (no edit for head and tail, no name change for me) (Ben) 
 * About: add version number of the app
+* Map view: add hint about map file size (ca. 10MB)
 
 In work: 
 
