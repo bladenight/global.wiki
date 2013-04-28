@@ -17,6 +17,8 @@ Todo:
 * Better design for social live (no edit for head and tail, no name change for me) (Ben) 
 * About: add version number of the app
 * Map view: add hint about map file size (ca. 10MB)
+* Social view: prevent deletion of ME, TAIL and HEAD
+* Social view: use circles instead of squares to be aligned with the map symbols
 
 In work: 
 
