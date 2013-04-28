@@ -6,19 +6,21 @@ Todo:
 * Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
 * Map view: implement time out of the displayed information
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
-* Reduce logging
-* User documentation
 * Bug: social -> confirm friend -> send (without having touched the code field) -> crash
 * switch from social live to action live does not working properly (e.g. own location is lost)
 * Better design for social live (no edit for head and tail, no name change for me) (Ben) 
 * Map view: add hint about map file size (ca. 10MB)
-* Social view: prevent deletion of ME, TAIL and HEAD
 * Social view: use circles instead of squares to be aligned with the map symbols
 * Selection view: disable the "participate" button when applicable (Bladenight cancelled, pending or start date too far in the future)
+
+For release:
+* Reduce logging
+* User documentation
 
 In work: 
 
 Done:
+* Social view: prevent deletion of ME, TAIL and HEAD
 * About: add version number of the app
 * General: fix problem(s) while rotating the phone -> rotation disabled
 * General: move hard-coded strings to XML
