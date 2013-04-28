@@ -19,6 +19,7 @@ Todo:
 * Map view: add hint about map file size (ca. 10MB)
 * Social view: prevent deletion of ME, TAIL and HEAD
 * Social view: use circles instead of squares to be aligned with the map symbols
+* Selection view: disable the "participate" button when applicable (Bladenight cancelled, pending or start date too far in the future)
 
 In work: 
 
