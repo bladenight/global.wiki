@@ -75,3 +75,4 @@ Low prio:
 * Social view: show head and tail with a nice design
 * Admin: allow to change the status/route several times in a row
 * General: add possibility for admins to specify the server URL
+* Map view: during download, display amount of data downloaded instead of x/100
