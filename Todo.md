@@ -11,7 +11,6 @@ Todo:
 * Bug: social -> confirm friend -> send (without having touched the code field) -> crash
 * switch from social live to action live does not working properly (e.g. own location is lost)
 * Better design for social live (no edit for head and tail, no name change for me) (Ben) 
-* About: add version number of the app
 * Map view: add hint about map file size (ca. 10MB)
 * Social view: prevent deletion of ME, TAIL and HEAD
 * Social view: use circles instead of squares to be aligned with the map symbols
@@ -20,6 +19,7 @@ Todo:
 In work: 
 
 Done:
+* About: add version number of the app
 * General: fix problem(s) while rotating the phone -> rotation disabled
 * General: move hard-coded strings to XML
 * General: translate all strings to german
