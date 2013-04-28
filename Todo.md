@@ -1,15 +1,15 @@
 Todo:
-* Map view: real text size in the progress bar is currently depending on the resolution (Ben)
-* General: warn or force user to install new client version
-* General: implement initial handshake between client and server
-* Social view: sort users correctly when there is no RealtimeData available
+* Selection view: disable the "participate" button when applicable (Bladenight cancelled, pending or start date too far in the future)
 * Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
+* Social view: sort users correctly when there is no RealtimeData available
+* Social view: Better design for social live (no edit for head and tail, no name change for me) (Ben) 
+* Social view: use circles instead of squares to be aligned with the map symbols
+* Map view: real text size in the progress bar is currently depending on the resolution (Ben)
 * Map view: implement time out of the displayed information
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
-* Better design for social live (no edit for head and tail, no name change for me) (Ben) 
 * Map view: add hint about map file size (ca. 10MB)
-* Social view: use circles instead of squares to be aligned with the map symbols
-* Selection view: disable the "participate" button when applicable (Bladenight cancelled, pending or start date too far in the future)
+* General: warn or force user to install new client version
+* General: implement initial handshake between client and server
 
 For release:
 * Reduce logging
