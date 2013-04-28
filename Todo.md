@@ -1,6 +1,8 @@
 Todo:
 * Selection view: disable the "participate" button when applicable (Bladenight cancelled, pending or start date too far in the future)
 * Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
+* Selection view: add possibility to define a custom color in addition to the predefined colors
+* Selection view: assign a less used colors by default for new friends
 * Social view: sort users correctly when there is no RealtimeData available
 * Social view: Better design for social live (no edit for head and tail, no name change for me) (Ben) 
 * Social view: use circles instead of squares to be aligned with the map symbols
