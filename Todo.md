@@ -16,6 +16,7 @@ Todo till season start (beta event):
 * Map view: real text size in the progress bar is currently depending on the resolution (Ben)
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Contact Greencity about app page
+* Click on "service running" notification shall lead to the map activity, not the main activity
 
 Todo before first official release:
 * Stop the service automatically when the event is finished
