@@ -1,25 +1,37 @@
-Todo:
-* Selection view: disable the "participate" button when applicable (Bladenight cancelled, pending or start date too far in the future)
-* Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
-* Selection view: add possibility to define a custom color in addition to the predefined colors
+Todo before beta testing:
+* Update events and routes (config on the server)
+* Fix: First friend is called Freund2
+* Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
+* Social view: copy code to clipboard automatically + inform user
+
+Todo till season start (beta event):
+* Selection view: enable the "participate" button only if light is green and less than 30min until start
+* Selection view: display traffic light only on the very day of the event
 * Selection view: assign a less used colors by default for new friends
+* Selection view: optimize current graphical design
 * Social view: sort users correctly when there is no RealtimeData available
 * Social view: Better design for social live (no edit for head and tail, no name change for me) (Ben) 
-* Social view: use circles instead of squares to be aligned with the map symbols
 * Map view: real text size in the progress bar is currently depending on the resolution (Ben)
-* Map view: implement time out of the displayed information
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
-* Map view: add hint about map file size (ca. 10MB)
+* Contact Greencity about app page
+
+Todo before first official release:
+* Investigate why the application start takes so long
+* Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
+* Selection view: add possibility to define a custom color in addition to the predefined colors
+* Social view: use circles instead of squares to be aligned with the map symbols
+* Map view: implement time out of the displayed information (1min)
 * General: warn or force user to install new client version
 * General: implement initial handshake between client and server
-
-For release:
 * Reduce logging
 * User documentation
+* Graphical redesign
+* Dialog to inform about hew features on start / when updates are available
 
 In work: 
 
 Done:
+* Map view: add hint about map file size (ca. 10MB)
 * Bug: social -> confirm friend -> send (without having touched the code field) -> crash
 * switch from social live to action live does not working properly (e.g. own location is lost)
 * Social view: prevent deletion of ME, TAIL and HEAD
@@ -75,6 +87,10 @@ Low prio:
 * Global: Notify server when stopping tracking service
 * Global: Use JsonCacheAccess in Friends() instead of preferences
 * Social view: show head and tail with a nice design
+* Social View: Add friend via SMS
 * Admin: allow to change the status/route several times in a row
 * General: add possibility for admins to specify the server URL
 * Map view: during download, display amount of data downloaded instead of x/100
+* Update help text from server
+
+
