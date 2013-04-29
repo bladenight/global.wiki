@@ -1,4 +1,4 @@
-Todo before beta testing:
+Todo before beta testing (01.05.):
 * Update events and routes (config on the server)
 * Fix: First friend is called Freund2
 * Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
@@ -9,7 +9,7 @@ Todo till season start (beta event):
 * Selection view: enable the "participate" button only if light is green and less than 30min until start
 * Selection view: display traffic light only on the very day of the event
 * Selection view: assign a less used colors by default for new friends
-* Selection view: optimize current graphical design (
+* Selection view: optimize current graphical design
 * Social view: sort users correctly when there is no RealtimeData available
 * Social view: Better design for social live (no edit for head and tail, no name change for me) (Ben) 
 * Map view: real text size in the progress bar is currently depending on the resolution (Ben)
@@ -18,6 +18,7 @@ Todo till season start (beta event):
 * Click on "service running" notification shall lead to the map activity, not the main activity
 
 Todo before first official release:
+* Add column titles in the live social view
 * Stop the service automatically when the event is finished
 * Investigate why the application start takes so long
 * Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
