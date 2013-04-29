@@ -31,6 +31,7 @@ Todo before first official release:
 * User documentation
 * Graphical redesign
 * Dialog to inform about hew features on start / when updates are available
+* Warn user if GPS system not available (when starting tracking and the map activity)
 
 In work: 
 
