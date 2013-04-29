@@ -4,7 +4,6 @@ Todo before beta testing:
 * Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
 * Social view: copy code to clipboard automatically + inform user
 * Selection view: replace eye by world map symbol
-* Correct bug: start app, switch to social, switch to map -> crash
 
 Todo till season start (beta event):
 * Selection view: enable the "participate" button only if light is green and less than 30min until start
