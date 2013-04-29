@@ -11,7 +11,7 @@ Todo till season start (beta event):
 * Selection view: assign a less used colors by default for new friends
 * Selection view: optimize current graphical design
 * Social view: sort users correctly when there is no RealtimeData available
-* Social view: Better design for social live (no edit for head and tail, no name change for me) (Ben) 
+* Social view: Better design for social live (no edit for head and tail, no name change for me, highlight me, tail and head) (Ben) 
 * Map view: real text size in the progress bar is currently depending on the resolution (Ben)
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Contact Greencity about app page
