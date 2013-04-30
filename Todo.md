@@ -33,6 +33,26 @@ Todo before first official release:
 * Dialog to inform about hew features on start / when updates are available
 * Warn user if GPS system not available (when starting tracking and the map activity)
 
+Low prio:
+* push notifications for status change
+* start screen showing advertisement (aok), logo, etc 
+* Map View: change zoom when click on procession bar
+* Selection view: Background shall be a simplified map
+* Selection view: Route shall be displayed as overlay on top of map
+* SqlLite DB for friends instead of JSON
+* Social view: add timeout/error handling for server commands
+* Global: Notify server when stopping tracking service
+* Global: Use JsonCacheAccess in Friends() instead of preferences
+* Social view: show head and tail with a nice design
+* Social View: Add friend via SMS
+* Admin: allow to change the status/route several times in a row
+* General: add possibility for admins to specify the server URL
+* Map view: during download, display amount of data downloaded instead of x/100
+* Update help text from server
+
+
+
+
 In work: 
 
 Done:
@@ -81,21 +101,5 @@ Done:
 * Tester documentation
  * Map download
  * Add friends
-
-
-Low prio:
-* Map View: change zoom when click on procession bar
-* Selection view: Background shall be a simplified map
-* Selection view: Route shall be displayed as overlay on top of map
-* SqlLite DB for friends instead of JSON
-* Social view: add timeout/error handling for server commands
-* Global: Notify server when stopping tracking service
-* Global: Use JsonCacheAccess in Friends() instead of preferences
-* Social view: show head and tail with a nice design
-* Social View: Add friend via SMS
-* Admin: allow to change the status/route several times in a row
-* General: add possibility for admins to specify the server URL
-* Map view: during download, display amount of data downloaded instead of x/100
-* Update help text from server
 
 
