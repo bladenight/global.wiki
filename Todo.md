@@ -5,7 +5,6 @@ Todo till season start (beta event):
 * Update routes on the server (not yet available from greencity)
 * Selection view: assign a less used colors by default for new friends
 * Selection view: optimize current graphical design
-* Selection view: crash when data is retrieved from cache and event dates fetched from the server are different
 * Social view: sort users correctly when there is no RealtimeData available
 * Social view: Better design for social live (no edit for head and tail, no name change for me, highlight me, tail and head) (Ben) 
 * Map view: real text size in the progress bar is currently depending on the resolution (Ben)
@@ -102,5 +101,6 @@ Done:
 * Selection view: replace eye by world map symbol
 * Selection view: enable the "participate" button only if light is green and less than 30min until start (Olivier)
 * Selection view: display traffic light only on the very day of the event (Olivier)
+* Selection view: crash when data is retrieved from cache and event dates fetched from the server are different
 
 
