@@ -17,7 +17,6 @@ Todo till season start (beta event):
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Contact Greencity about app page
 * Click on "service running" notification shall lead to the map activity, not the main activity
-* Server: when a discrepancy is found in a .per file, log appropriately
 
 Todo before first official release:
 * Add column titles in the live social view
@@ -103,5 +102,6 @@ Done:
 * Tester documentation
  * Map download
  * Add friends
+* Server: when a discrepancy is found in a .per file, log appropriately
 
 
