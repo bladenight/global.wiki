@@ -1,7 +1,6 @@
 Todo before beta testing (01.05.):
 * Fix: First friend is called Freund2
 * Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
-* Selection view: replace eye by world map symbol
 
 Todo till season start (beta event):
 * Update routes on the server (not yet available from greencity)
@@ -103,5 +102,6 @@ Done:
  * Add friends
 * Server: when a discrepancy is found in a .per file, log appropriately
 * Social view: copy code to clipboard automatically + inform user
+* Selection view: replace eye by world map symbol
 
 
