@@ -3,8 +3,6 @@ Todo before beta testing (01.05.):
 
 Todo till season start (beta event):
 * Update routes on the server (not yet available from greencity)
-* Selection view: enable the "participate" button only if light is green and less than 30min until start (Olivier)
-* Selection view: display traffic light only on the very day of the event (Olivier)
 * Selection view: assign a less used colors by default for new friends
 * Selection view: optimize current graphical design
 * Selection view: crash when data is retrieved from cache and event dates fetched from the server are different
@@ -102,5 +100,7 @@ Done:
 * Social view: copy code to clipboard automatically + inform user
 * Fix: First friend is called Freund2
 * Selection view: replace eye by world map symbol
+* Selection view: enable the "participate" button only if light is green and less than 30min until start (Olivier)
+* Selection view: display traffic light only on the very day of the event (Olivier)
 
 
