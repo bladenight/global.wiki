@@ -4,9 +4,9 @@ Todo before beta testing (01.05.):
 Todo till season start (beta event):
 * Update routes on the server (not yet available from greencity)
 * Selection view: assign a less used colors by default for new friends
-* Selection view: optimize current graphical design
+* Selection view: optimize current graphical design (Ben)
 * Social view: Better design for social live (no edit for head and tail, no name change for me, highlight me, tail and head) (Ben) 
-* Map view: real text size in the progress bar is currently depending on the resolution (Ben)
+* Map view: real text size in the progress bar is currently depending on the resolution 
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Contact Greencity about app page
 * Click on "service running" notification shall lead to the map activity, not the main activity
