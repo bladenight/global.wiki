@@ -1,5 +1,5 @@
 # Hintergrund
-Die offizielle AOK Blade Night Applikation ist eine neue Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar, eine Version für die iPhone ist auch vorgesehen aber noch nicht konkret geplant.
+Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar. Eine Version für die iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
 
 Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 * Übersicht über kommende und vergangene Termine
@@ -10,7 +10,7 @@ Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 
 Diese Seite richtet sich an alle, die die App vor dem Start testen wollen. Ein Formular befindet sich am Ende dieser Seite um uns die Ergebnisse zu schicken.
 
-Die App wird ehrenamtlich von Benjamin Ükermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, geschrieben.
+Die App wird ehrenamtlich von Benjamin Ükermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt.
 
 # Hinweise
 
@@ -25,7 +25,7 @@ Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
 
 Die erste Taste ermöglicht es, die Strecke auf der Karte anzuschauen, bzw. die Blade Night zu beobachten.
 
-Die zweite ist nur für den nächsten Termin aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert und an den Server geschickt, der sie für die Lokalisierung des Zuges bewerten wird, und gegebenenfalls an die Freunde weiterleiten (s. unten).
+Die zweite wird kurz vor dem Start aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert an den Server geschickt, der sie für die Lokalisierung des Zuges bewerten wird, und gegebenenfalls an die Freunde weiterleiten (s. unten).
 
 Die dritte Taste wird in der Zukunft den Zugriff zu den Statistiken ermöglichen.
 
