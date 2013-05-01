@@ -47,11 +47,10 @@ Low prio:
 * General: add possibility for admins to specify the server URL
 * Map view: during download, display amount of data downloaded instead of x/100
 * Update help text from server
+* Server: correct inconsistencies in the server configuration (.path vs. .dir)
 
 
 
-
-In work: 
 
 Done:
 * Map view: add hint about map file size (ca. 10MB)
