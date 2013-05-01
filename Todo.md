@@ -1,5 +1,5 @@
 Todo before beta testing (01.05.):
-* Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
+
 
 Todo till season start (beta event):
 * Update routes on the server (not yet available from greencity)
@@ -49,6 +49,7 @@ Low prio:
 
 
 Done:
+* Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
 * Map view: add hint about map file size (ca. 10MB)
 * Bug: social -> confirm friend -> send (without having touched the code field) -> crash
 * switch from social live to action live does not working properly (e.g. own location is lost)
