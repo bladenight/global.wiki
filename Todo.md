@@ -48,7 +48,7 @@ Low prio:
 * Map view: during download, display amount of data downloaded instead of x/100
 * Update help text from server
 * Server: correct inconsistencies in the server configuration (.path vs. .dir)
-
+* Server: cache route content. Currently the KML file is read on every client request.
 
 
 
