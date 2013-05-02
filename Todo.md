@@ -1,5 +1,3 @@
-Todo before beta testing (01.05.):
-
 
 Todo till season start (beta event):
 * Update routes on the server (not yet available from greencity)
