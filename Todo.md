@@ -20,7 +20,7 @@ Todo before first official release:
 * Reduce logging
 * User documentation
 * Graphical redesign
-* Dialog to inform about hew features on start / when updates are available
+* Dialog to inform about new features on start / when updates are available
 * Warn user if GPS system not available (when starting tracking and the map activity)
 
 Low prio:
