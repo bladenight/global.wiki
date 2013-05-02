@@ -34,12 +34,9 @@ Low prio:
 * Global: Use JsonCacheAccess in Friends() instead of preferences
 * Social view: show head and tail with a nice design
 * Social View: Add friend via SMS
-* Admin: allow to change the status/route several times in a row
 * General: add possibility for admins to specify the server URL
 * Map view: during download, display amount of data downloaded instead of x/100
 * Update help text from server
-* Server: correct inconsistencies in the server configuration (.path vs. .dir)
-* Server: cache route content. Currently the KML file is read on every client request.
 
 
 
