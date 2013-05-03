@@ -2,6 +2,7 @@ Todo till season start (beta event):
 * Selection view: optimize current graphical design (Ben)
 * Social view: Better design for social live (no edit for head and tail, no name change for me, highlight me, tail and head) (Ben) 
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
+* Add visual feedback in case of connectivity issues between client and server
 * Click on "service running" notification shall lead to the map activity, not the main activity
   * Olivier: not that easy, requires a refactoring of the intent based interface
 * Contact Greencity about app page
