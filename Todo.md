@@ -1,4 +1,5 @@
 Todo till season start (beta event):
+* track names english/german ?
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Add visual feedback in case of connectivity issues between client and server
 * Click on "service running" notification shall lead to the map activity, not the main activity
