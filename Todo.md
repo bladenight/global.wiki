@@ -1,5 +1,4 @@
 Todo till season start (beta event):
-* Selection view: optimize current graphical design (Ben)
 * Social view: Better design for social live (no edit for head and tail, no name change for me, highlight me, tail and head) (Ben) 
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Add visual feedback in case of connectivity issues between client and server
@@ -43,6 +42,7 @@ Low prio:
 
 
 Done:
+* Selection view: optimize current graphical design (Ben)
 * Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
 * Map view: add hint about map file size (ca. 10MB)
 * Bug: social -> confirm friend -> send (without having touched the code field) -> crash
