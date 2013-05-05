@@ -3,10 +3,10 @@ Todo till season start (beta event):
 * Contact Greencity about app page
 * Update routes on the server (not yet available from greencity) 
 * if you go from social live view to map view, the position bar is not displayed
-* Click on "service running" notification shall lead to the map activity, not the main activity
-  * Olivier: not that easy, requires a refactoring of the intent based interface
 
 Todo before first official release:
+* Click on "service running" notification shall lead to the map activity, not the main activity
+  * Olivier: not that easy, requires a refactoring of the intent based interface
 * show offline/online on social view live
 * Add column titles in the live social view
 * Stop the service automatically when the event is finished
