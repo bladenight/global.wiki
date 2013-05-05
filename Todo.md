@@ -7,6 +7,7 @@ Todo till season start (beta event):
   * Olivier: not that easy, requires a refactoring of the intent based interface
 
 Todo before first official release:
+* show offline/online on social view live
 * Add column titles in the live social view
 * Stop the service automatically when the event is finished
 * Investigate why the application start takes so long
