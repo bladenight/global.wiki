@@ -3,7 +3,8 @@ Todo till season start (beta event):
 * Click on "service running" notification shall lead to the map activity, not the main activity
   * Olivier: not that easy, requires a refactoring of the intent based interface
 * Contact Greencity about app page
-* Update routes on the server (not yet available from greencity)
+* Update routes on the server (not yet available from greencity) 
+** use abbr! (e.g. ns for North - short)
 * if you go from social live view to map view, the position bar is not displayed
 
 Todo before first official release:
