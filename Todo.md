@@ -1,6 +1,5 @@
 Todo till season start (beta event):
 * track names english/german ?
-* Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Add visual feedback in case of connectivity issues between client and server
 * Click on "service running" notification shall lead to the map activity, not the main activity
   * Olivier: not that easy, requires a refactoring of the intent based interface
@@ -43,6 +42,7 @@ Low prio:
 
 
 Done:
+* Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Social view: Better design for social live (no edit for head and tail, no name change for me, highlight me, tail and head) (Ben) 
 * Selection view: optimize current graphical design (Ben)
 * Help dialog on first start and on demand (https://developer.android.com/guide/topics/data/data-storage.html#pref)
