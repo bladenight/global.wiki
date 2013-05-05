@@ -5,7 +5,7 @@ Todo till season start (beta event):
   * Olivier: not that easy, requires a refactoring of the intent based interface
 * Contact Greencity about app page
 * Update routes on the server (not yet available from greencity)
-* inactive friends should not be inflated on social view action 
+* if you go from social live view to map view, the position bar is not displayed
 
 Todo before first official release:
 * Add column titles in the live social view
@@ -42,6 +42,7 @@ Low prio:
 
 
 Done:
+* inactive friends should not be inflated on social view action 
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
 * Social view: Better design for social live (no edit for head and tail, no name change for me, highlight me, tail and head) (Ben) 
 * Selection view: optimize current graphical design (Ben)
