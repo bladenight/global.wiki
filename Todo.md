@@ -1,8 +1,9 @@
-Todo till season start (beta event):
+Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
 * Update routes on the server (not yet available from greencity) 
 * if you go from social live view to map view, the position bar is not displayed
+* add "locate me" button for the map
 
 Todo before first official release:
 * Click on "service running" notification shall lead to the map activity, not the main activity
