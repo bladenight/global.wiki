@@ -3,7 +3,7 @@ Todo till beta event:
 * Contact Greencity about app page
 * Update routes on the server (not yet available from greencity) 
 * if you go from social live view to map view, the position bar is not displayed
-* add "locate me" button for the map
+* functionality for "locate me" button + icon
 
 Todo before first official release:
 * Click on "service running" notification shall lead to the map activity, not the main activity
