@@ -14,7 +14,6 @@ Todo before first official release:
 * Social view: use circles instead of squares to be aligned with the map symbols
 * Map view: implement time out of the displayed information (1min)
 * General: warn or force user to install new client version
-* General: implement initial handshake between client and server
 * Reduce logging
 * User documentation
 * Graphical redesign
@@ -104,5 +103,6 @@ Done:
 * Update routes on the server (not yet available from greencity) 
 * if you go from social live view to map view, the position bar is not displayed
 * functionality for "locate me" button + icon
+* General: implement initial handshake between client and server
 
 
