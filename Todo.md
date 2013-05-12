@@ -1,9 +1,6 @@
 Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
-* Update routes on the server (not yet available from greencity) 
-* if you go from social live view to map view, the position bar is not displayed
-* functionality for "locate me" button + icon
 
 Todo before first official release:
 * Click on "service running" notification shall lead to the map activity, not the main activity
@@ -104,5 +101,8 @@ Done:
 * Social view: sort users correctly when there is no RealtimeData available
 * Selection view: assign a less used colors by default for new friends
 * Map view: real text size in the progress bar is currently depending on the resolution 
+* Update routes on the server (not yet available from greencity) 
+* if you go from social live view to map view, the position bar is not displayed
+* functionality for "locate me" button + icon
 
 
