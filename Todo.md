@@ -1,4 +1,6 @@
 Todo till beta event:
+* Social: Use JsonCacheAccess in Friends() instead of preferences
+* Social: friends are not displayed at all if the server is not available
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
 * Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
@@ -30,7 +32,6 @@ Low prio:
 * SqlLite DB for friends instead of JSON
 * Social view: add timeout/error handling for server commands
 * Global: Notify server when stopping tracking service
-* Global: Use JsonCacheAccess in Friends() instead of preferences
 * Social view: show head and tail with a nice design
 * Social View: Add friend via SMS
 * General: add possibility for admins to specify the server URL
