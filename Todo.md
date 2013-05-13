@@ -4,6 +4,7 @@ Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
 * Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
+* Modify title of the map activity according to context ("Live" only if really live, otherwise "Preview")
 
 Todo before first official release:
 * Click on "service running" notification shall lead to the map activity, not the main activity
@@ -16,7 +17,6 @@ Todo before first official release:
 * Selection view: add possibility to define a custom color in addition to the predefined colors
 * Social view: use circles instead of squares to be aligned with the map symbols
 * Map view: implement time out of the displayed information (1min)
-* General: warn or force user to install new client version
 * Reduce logging
 * User documentation
 * Graphical redesign
@@ -106,5 +106,6 @@ Done:
 * if you go from social live view to map view, the position bar is not displayed
 * functionality for "locate me" button + icon
 * General: implement initial handshake between client and server
+* General: warn user to install new client version
 
 
