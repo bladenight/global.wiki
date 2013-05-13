@@ -29,11 +29,11 @@ Low prio:
 * Map View: change zoom when click on procession bar
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
-* SqlLite DB for friends instead of JSON
 * Social view: add timeout/error handling for server commands
 * Global: Notify server when stopping tracking service
 * Social view: show head and tail with a nice design
 * Social View: Add friend via SMS
+* Social View: Add friend via QR code
 * General: add possibility for admins to specify the server URL
 * Map view: during download, display amount of data downloaded instead of x/100
 * Update help text from server
