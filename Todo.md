@@ -2,7 +2,6 @@ Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
 * Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
-* Modify title of the map activity according to context ("Live" only if really live, otherwise "Preview")
 
 Todo before first official release:
 * Click on "service running" notification shall lead to the map activity, not the main activity
@@ -106,5 +105,6 @@ Done:
 * General: implement initial handshake between client and server
 * General: warn user to install new client version
 * Social: friends are not displayed at all if the server is not available
+* Modify title of the map activity according to context ("Live" only if really live, otherwise "Preview")
 
 
