@@ -1,5 +1,4 @@
 Todo till beta event:
-* Social: Use JsonCacheAccess in Friends() instead of preferences
 * Social: friends are not displayed at all if the server is not available
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
