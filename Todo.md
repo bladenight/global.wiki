@@ -1,5 +1,4 @@
 Todo till beta event:
-* Social: friends are not displayed at all if the server is not available
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
 * Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
@@ -106,5 +105,6 @@ Done:
 * functionality for "locate me" button + icon
 * General: implement initial handshake between client and server
 * General: warn user to install new client version
+* Social: friends are not displayed at all if the server is not available
 
 
