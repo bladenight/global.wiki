@@ -16,7 +16,7 @@ Todo before first official release:
 * Dialog to inform about new features on start / when updates are available
 * Warn user if GPS system not available (when starting tracking and the map activity)
 
-Low prio:
+Lower prio:
 * push notifications for status change
 * start screen showing advertisement (aok), logo, etc 
 * Map View: change zoom when click on procession bar
