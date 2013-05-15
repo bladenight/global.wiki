@@ -6,7 +6,7 @@ Todo before first official release:
 * show offline/online on social view live
 * Add column titles in the live social view
 * Stop the service automatically when the event is finished
-* Investigate why the application start takes so long
+* Stop the service automatically when the battery gets too low
 * Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
 * Selection view: add possibility to define a custom color in addition to the predefined colors
 * Social view: use circles instead of squares to be aligned with the map symbols
