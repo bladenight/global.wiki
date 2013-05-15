@@ -1,6 +1,5 @@
 Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
-* Contact Greencity about app page
 
 Todo before first official release:
 * Investigate problems with the screen rotation and reenable if possible
@@ -107,5 +106,6 @@ Done:
 * Modify title of the map activity according to context ("Live" only if really live, otherwise "Preview")
 * Click on "service running" notification shall lead to the map activity, not the main activity
 * Selection view: improve the page indicator : show past event vs. future events ; show next event
+* Contact Greencity about app page
 
 
