@@ -3,6 +3,7 @@ Todo till beta event:
 * Contact Greencity about app page
 
 Todo before first official release:
+* Investigate problems with the screen rotation and reenable if possible
 * show offline/online on social view live
 * Add column titles in the live social view
 * Stop the service automatically when the event is finished
