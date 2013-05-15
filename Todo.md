@@ -1,7 +1,6 @@
 Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
 * Contact Greencity about app page
-* Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
 
 Todo before first official release:
 * Click on "service running" notification shall lead to the map activity, not the main activity
@@ -34,6 +33,8 @@ Low prio:
 * General: add possibility for admins to specify the server URL
 * Map view: during download, display amount of data downloaded instead of x/100
 * Update help text from server
+* Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
+
 
 
 
