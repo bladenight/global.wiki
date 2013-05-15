@@ -7,7 +7,6 @@ Todo before first official release:
 * Add column titles in the live social view
 * Stop the service automatically when the event is finished
 * Stop the service automatically when the battery gets too low
-* Selection view: improve the page indicator : use orange inline wheels ; show past event vs. future events ; show next event
 * Selection view: add possibility to define a custom color in addition to the predefined colors
 * Social view: use circles instead of squares to be aligned with the map symbols
 * Map view: implement time out of the displayed information (1min)
@@ -106,5 +105,6 @@ Done:
 * Social: friends are not displayed at all if the server is not available
 * Modify title of the map activity according to context ("Live" only if really live, otherwise "Preview")
 * Click on "service running" notification shall lead to the map activity, not the main activity
+* Selection view: improve the page indicator : show past event vs. future events ; show next event
 
 
