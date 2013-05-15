@@ -3,8 +3,6 @@ Todo till beta event:
 * Contact Greencity about app page
 
 Todo before first official release:
-* Click on "service running" notification shall lead to the map activity, not the main activity
-  * Olivier: not that easy, requires a refactoring of the intent based interface
 * show offline/online on social view live
 * Add column titles in the live social view
 * Stop the service automatically when the event is finished
@@ -107,5 +105,6 @@ Done:
 * General: warn user to install new client version
 * Social: friends are not displayed at all if the server is not available
 * Modify title of the map activity according to context ("Live" only if really live, otherwise "Preview")
+* Click on "service running" notification shall lead to the map activity, not the main activity
 
 
