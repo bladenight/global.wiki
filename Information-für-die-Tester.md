@@ -1,5 +1,5 @@
 # Hintergrund
-Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar. Eine Version für die iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
+Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar. Eine Version für iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
 
 Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 * Übersicht über kommende und vergangene Termine
@@ -10,7 +10,7 @@ Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 
 Diese Seite richtet sich an alle, die die App vor dem Start testen wollen. Ein Formular befindet sich am Ende dieser Seite um uns die Ergebnisse zu schicken.
 
-Die App wird ehrenamtlich von Benjamin Ükermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt.
+Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt.
 
 # Hinweise
 
@@ -25,15 +25,15 @@ Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
 
 Die erste Taste ermöglicht es, die Strecke auf der Karte anzuschauen, bzw. die Blade Night zu beobachten.
 
-Die zweite wird kurz vor dem Start aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert an den Server geschickt, der sie für die Lokalisierung des Zuges bewerten wird, und gegebenenfalls an die Freunde weiterleiten (s. unten).
+Die zweite wird kurz vor dem Start aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert an den Server geschickt, der sie für die Lokalisierung des Zuges bewertet, und gegebenenfalls an die Freunde weiterleitet (s. unten).
 
-Die dritte Taste wird in der Zukunft den Zugriff zu den Statistiken ermöglichen.
+Die dritte Taste wird in der Zukunft den Zugriff zu Statistiken ermöglichen.
 
 Die Navigation zwischen den Terminen erfolgt durch wischen oder klicken auf den Pfeilen.
 
 ![Future event](https://github.com/bladenight/global/raw/master/screenshots/selection-future-event.png)
 
-Das erste Mal, dass eine Karte angezeigt wird, wird das Kartenmaterial heruntergeladen.
+Das erste Mal, wenn eine Karte angezeigt wird, wird das Kartenmaterial heruntergeladen.
 
 ![Map download](https://github.com/bladenight/global/raw/master/screenshots/map-download.png)
 
@@ -41,7 +41,7 @@ Dann erscheint die Strecke auf der Karte:
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-route.png)
 
-Während der Bladenight sieht die Anzeige dann so aus. Leider kann sie derzeit nur während der Veranstaltung getestet werden.
+Während der Blade Night sieht die Anzeige dann so aus. Leider kann sie derzeit nur während der Veranstaltung getestet werden.
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-live.png)
 
@@ -57,15 +57,15 @@ Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet
 * Andi selektiert "Freund einladen"
 * Ein Code wird angezeigt, zum Beispiel 123456
 * Andi gibt den Code an Esther weiter (zum Beispiel mündlich)
-* Esther klickt auf dem "+"
+* Esther klickt auf "+"
 * Esther klick auf "Freund bestätigen"
 * Esther gibt den Code ein
 * Fertig !
-Ab dem Zeitpunkt können Esther und Andi sich gegenseitig in der App sehen.
+Ab dem Zeitpunkt können sich Esther und Andi gegenseitig in der App sehen.
 
 Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen.
 
-Später wird die App auch in der Lage, den Code komfortabler zu schicken (per SMS...).
+Später wird die App auch in der Lage sein, den Code komfortabler zu verschicken (per SMS...).
 
 Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende Zeile angepasst werden:
 
@@ -76,8 +76,8 @@ Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende
 ***
 Bitte:
 * diesen Formular in einer Email kopieren
-* ihn ausfüllen
-* an ocroquette@free.fr zuschicken
+* ausfüllen
+* an ocroquette@free.fr schicken
 
 Falls bestimmte Funtkionen nicht gestestet werden können (z.B. Freunde), einfach die entsprechenden Einträge des Formulars löschen.
 
