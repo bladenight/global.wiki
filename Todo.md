@@ -2,9 +2,9 @@ Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
 
 Todo before first official release:
+* Icons for social live header (with index REL or ABS)
 * Investigate problems with the screen rotation and reenable if possible
 * show offline/online on social view live
-* Add column titles in the live social view
 * Stop the service automatically when the event is finished
 * Stop the service automatically when the battery gets too low
 * Selection view: add possibility to define a custom color in addition to the predefined colors
@@ -36,6 +36,7 @@ Lower prio:
 
 
 Done:
+* Add column titles in the live social view
 * track names english/german ?
 * inactive friends should not be inflated on social view action 
 * Map view: the route is not highlighted enough. Idea: add a thin white line on top of the green thick line
