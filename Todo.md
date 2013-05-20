@@ -18,6 +18,7 @@ Todo before first official release:
 * Warn user if GPS system not available (when starting tracking and the map activity)
 
 Lower prio:
+* Social: add user instructions the first time the social activity is opened
 * push notifications for status change
 * start screen showing advertisement (aok), logo, etc 
 * Map View: change zoom when click on procession bar
