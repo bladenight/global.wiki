@@ -1,0 +1,69 @@
+# Hintergrund
+Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar. Eine Version für iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
+
+Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
+* Übersicht über kommende und vergangene Termine
+* Anzeige der Strecken auf der Karte
+* Live Anzeige des Zuges während der Blade Night
+* Live Anzeige der eigenen Position auf der Strecke und innerhalb des Zuges
+* Freunde hinzufügen und Live verfolgen
+
+Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt.
+
+# Hinweise
+
+Die Applikation heißt "AOK Blade Night" und kann [aus dem Google Play Store](https://play.google.com/store/apps/details?id=de.greencity.bladenightapp.android) herunterladen werden.
+
+# Hauptseite
+Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
+
+![Next event](https://github.com/bladenight/global/raw/master/screenshots/selection-next-event.png)
+
+Die erste Taste ermöglicht es, die Strecke auf der Karte anzuschauen, bzw. die Blade Night zu beobachten.
+
+Die zweite wird kurz vor dem Start aktiv, und ermöglicht es, teilzunehmen. In diesem Fall werden die Koordinaten des Handys anonymisiert an den Server geschickt, der sie für die Lokalisierung des Zuges bewertet, und gegebenenfalls an die Freunde weiterleitet (s. unten).
+
+Die dritte Taste wird in der Zukunft den Zugriff zu Statistiken ermöglichen.
+
+Die Navigation zwischen den Terminen erfolgt durch wischen oder klicken auf den Pfeilen.
+
+![Future event](https://github.com/bladenight/global/raw/master/screenshots/selection-future-event.png)
+
+Das erste Mal, wenn eine Karte angezeigt wird, wird das Kartenmaterial heruntergeladen.
+
+![Map download](https://github.com/bladenight/global/raw/master/screenshots/map-download.png)
+
+Dann erscheint die Strecke auf der Karte:
+
+![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-route.png)
+
+Während der Blade Night sieht die Anzeige dann so aus. Leider kann sie derzeit nur während der Veranstaltung getestet werden.
+
+![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-live.png)
+
+Der Balken oben gibt eine Übersicht über die Position des Zuges (dunkelgrün) auf der Strecke (hell grün).
+Die Punkte auf der Karte und die Striche auf dem Balken stellen Freunde dar.
+
+Freunde können auf der Freunde Seite bearbeitet werden:
+
+![Friends overview](https://github.com/bladenight/global/raw/master/screenshots/friends-overview.png)
+
+Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet dafür keine Benutzernamen, Passwörter oder ähnliches, sondern einen Code. Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte so aus:
+* Andi klickt auf dem "+"
+* Andi selektiert "Freund einladen"
+* Ein Code wird angezeigt, zum Beispiel 123456
+* Andi gibt den Code an Esther weiter (zum Beispiel mündlich)
+* Esther klickt auf "+"
+* Esther klick auf "Freund bestätigen"
+* Esther gibt den Code ein
+* Fertig !
+Ab dem Zeitpunkt können sich Esther und Andi gegenseitig in der App sehen.
+
+Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen.
+
+Später wird die App auch in der Lage sein, den Code komfortabler zu verschicken (per SMS...).
+
+Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende Zeile angepasst werden:
+
+![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
+
