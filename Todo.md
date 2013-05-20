@@ -1,6 +1,7 @@
 Todo until the announcement:
 * Update documentation: newest screenshots, hints about the GPS
 * Reduce logging
+* Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
 
 High prio:
 * Add visual feedback in case of connectivity issues between client and server
@@ -10,7 +11,6 @@ High prio:
 * show offline/online on social view live
 * Stop the service automatically when the event is finished
 * Stop the service automatically when the battery gets too low
-* Selection view: add possibility to define a custom color in addition to the predefined colors
 * Social view: use circles instead of squares to be aligned with the map symbols
 * Map view: implement time out of the displayed information (1min)
 * Graphical redesign
