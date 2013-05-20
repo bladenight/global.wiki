@@ -3,7 +3,6 @@ Todo till beta event:
 
 Todo before first official release:
 * Map: add route name and length in the preview
-* BUG: default friends name always jumps from friend1 to friend3 to friend5 etc
 * Icons for social live header (with index REL or ABS)
 * Investigate problems with the screen rotation and reenable if possible
 * show offline/online on social view live
@@ -110,5 +109,6 @@ Done:
 * Click on "service running" notification shall lead to the map activity, not the main activity
 * Selection view: improve the page indicator : show past event vs. future events ; show next event
 * Contact Greencity about app page
+* BUG: default friends name always jumps from friend1 to friend3 to friend5 etc
 
 
