@@ -1,7 +1,8 @@
-Todo till beta event:
-* Add visual feedback in case of connectivity issues between client and server
+Todo until the announcement:
+* Update documentation, e.g. with the newest screenshots
 
-Todo before first official release:
+High prio:
+* Add visual feedback in case of connectivity issues between client and server
 * Map: add route name and length in the preview
 * Icons for social live header (with index REL or ABS)
 * Investigate problems with the screen rotation and reenable if possible
