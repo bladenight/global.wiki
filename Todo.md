@@ -2,6 +2,7 @@ Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
 
 Todo before first official release:
+* Map: add route name and length in the preview
 * BUG: default friends name always jumps from friend1 to friend3 to friend5 etc
 * Icons for social live header (with index REL or ABS)
 * Investigate problems with the screen rotation and reenable if possible
