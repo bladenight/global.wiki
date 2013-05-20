@@ -1,5 +1,6 @@
 Todo until the announcement:
-* Update documentation, e.g. with the newest screenshots
+* Update documentation: newest screenshots, hints about the GPS
+* Reduce logging
 
 High prio:
 * Add visual feedback in case of connectivity issues between client and server
@@ -12,8 +13,6 @@ High prio:
 * Selection view: add possibility to define a custom color in addition to the predefined colors
 * Social view: use circles instead of squares to be aligned with the map symbols
 * Map view: implement time out of the displayed information (1min)
-* Reduce logging
-* User documentation
 * Graphical redesign
 * Dialog to inform about new features on start / when updates are available
 * Warn user if GPS system not available (when starting tracking and the map activity)
