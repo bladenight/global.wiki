@@ -1,5 +1,6 @@
 Todo till beta event:
 * Add visual feedback in case of connectivity issues between client and server
+* Import the traffic lights from the BN web page into the application
 
 Todo before first official release:
 * Map: add route name and length in the preview
