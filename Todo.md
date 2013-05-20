@@ -2,6 +2,7 @@ Todo until the announcement:
 * Update documentation: newest screenshots, hints about the GPS
 * Reduce logging
 * Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
+* Update "About" page with actual links and addresses
 
 High prio:
 * Add visual feedback in case of connectivity issues between client and server
