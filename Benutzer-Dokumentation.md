@@ -10,10 +10,6 @@ Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 
 Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt.
 
-# Feedback und Kontakt
-
-Wir freuen uns auf Dein Feedback. Schreib uns an: app@aok-bladenight.de
-
 # Hinweise
 
 Die Applikation heißt "AOK Blade Night" und kann [aus dem Google Play Store](https://play.google.com/store/apps/details?id=de.greencity.bladenightapp.android) herunterladen werden.
@@ -71,3 +67,6 @@ Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
 
+# Feedback und Kontakt
+
+Wir freuen uns auf Dein Feedback. Schreib uns an: app@aok-bladenight.de
