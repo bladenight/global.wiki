@@ -1,5 +1,11 @@
-# Hintergrund
+
 Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar. Eine Version für iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
+
+# Feedback und Kontakt
+
+Wir freuen uns auf Dein Feedback. Schreib uns an: app@aok-bladenight.de
+
+# Funktionen
 
 Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 * Übersicht über kommende und vergangene Termine
@@ -67,6 +73,3 @@ Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
 
-# Feedback und Kontakt
-
-Wir freuen uns auf Dein Feedback. Schreib uns an: app@aok-bladenight.de
