@@ -12,7 +12,7 @@ Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Gree
 
 # Feedback und Kontakt
 
-Wir freuen uns auf Dein Feedback. Schreib uns an: app (at) aok-bladenight (punkt) de
+Wir freuen uns auf Dein Feedback. Schreib uns an: app@aok-bladenight.de
 
 # Hinweise
 
