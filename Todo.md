@@ -4,7 +4,6 @@ Todo until the announcement:
 * Reduce logging
 * Social view: investigate if the displayed times are correct / useful
 * Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
-* Update "About" page with actual links and addresses
 
 High prio:
 * Add visual feedback in case of connectivity issues between client and server
@@ -115,5 +114,6 @@ Done:
 * Contact Greencity about app page
 * BUG: default friends name always jumps from friend1 to friend3 to friend5 etc
 * Import the traffic lights from the BN web page into the application
+* Update "About" page with actual links and addresses
 
 
