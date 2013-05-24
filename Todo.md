@@ -4,11 +4,11 @@ Todo until the announcement:
 * Reduce logging
 * Social view: investigate if the displayed times are correct / useful
 * Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
+* Icons for social live header (with index REL or ABS)
 
 High prio:
 * Add visual feedback in case of connectivity issues between client and server
 * Map: add route name and length in the preview
-* Icons for social live header (with index REL or ABS)
 * Investigate problems with the screen rotation and reenable if possible
 * show offline/online on social view live
 * Stop the service automatically when the event is finished
