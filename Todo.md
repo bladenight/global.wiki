@@ -3,7 +3,6 @@ Todo until the announcement:
 * Update app page on the play store: newest screenshots, link to the official page...
 * Reduce logging
 * Social view: investigate if the displayed times are correct / useful
-* Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
 * Icons for social live header (with index REL or ABS)
 
 High prio:
@@ -18,11 +17,11 @@ High prio:
 * Graphical redesign
 * Dialog to inform about new features on start / when updates are available
 * Warn user if GPS system not available (when starting tracking and the map activity)
+* start screen showing advertisement (aok), logo, etc 
 
 Lower prio:
 * Social: add user instructions the first time the social activity is opened
 * push notifications for status change
-* start screen showing advertisement (aok), logo, etc 
 * Map View: change zoom when click on procession bar
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
@@ -40,6 +39,7 @@ Lower prio:
 
 
 Done:
+* Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
 * Add column titles in the live social view
 * track names english/german ?
 * inactive friends should not be inflated on social view action 
