@@ -1,4 +1,5 @@
 Todo until the announcement:
+* Link to github page from BN page
 * Update documentation: newest screenshots, hints about the GPS
 * Update app page on the play store: newest screenshots, link to the official page...
 * Reduce logging
@@ -20,6 +21,7 @@ High prio:
 * start screen showing advertisement (aok), logo, etc 
 
 Lower prio:
+* center view on track or procession?
 * Social: add user instructions the first time the social activity is opened
 * push notifications for status change
 * Map View: change zoom when click on procession bar
