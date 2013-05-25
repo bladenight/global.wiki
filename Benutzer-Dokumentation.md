@@ -1,4 +1,3 @@
-
 Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar. Eine Version für iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
 
 # Feedback und Kontakt
@@ -16,7 +15,7 @@ Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 
 Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt.
 
-# Hinweise
+# Installation
 
 Die Applikation heißt "AOK Blade Night" und kann [aus dem Google Play Store](https://play.google.com/store/apps/details?id=de.greencity.bladenightapp.android) herunterladen werden.
 
@@ -72,4 +71,14 @@ Später wird die App auch in der Lage sein, den Code komfortabler zu verschicken
 Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende Zeile angepasst werden:
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
+
+# GPS (Positionierung)
+
+Viele Funktionen erfordern die eigene Position, und zwar mit einer guten Genauigkeit. Dafür ist es ganz wichtig das GPS des Handys einzuschalten, und darauf zu achten, das Handy einen "Fix" hat. Um sich mit dem GPS System zu lokalisieren braucht das Handy Signale von mehreren Satelliten zu empfangen. Während das Handy nach Satelliten sucht, blinkt das GPS Symbol in der Status Leiste. Hier ist ein Beispiel (Samsung Galaxy W):
+
+![GPS, no fix](https://github.com/bladenight/global/raw/master/screenshots/gps.gif)
+
+Wenn das Handy den "Fix" hat, und damit die eigene Position genau ermitteln kann, leuchtet das Symbol:
+
+![GPS, with fix](https://github.com/bladenight/global/raw/master/screenshots/gps.png)
 
