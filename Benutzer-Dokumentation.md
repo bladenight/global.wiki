@@ -72,6 +72,21 @@ Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
 
+# Live Funktionen
+
+Während der Blade Night, und wenn das Tracking läuft, werden die Live Daten der Freunde angezeigt:
+
+![Friends overview](https://github.com/bladenight/global/raw/master/screenshots/friends-live.png)
+
+Daraus weiss ich dass:
+* ich bei ca. 4670m bin, 755m entfernt vom Zugkopf
+* Klaus 72m vor mir ist
+* Ulrike ca. 1280m hinter mir ist
+
+Darüber hinaus, wenn ich jetzt anhalte, würde Ulrike ca. 31 Sekunden brauchen, um mich zu treffen, und das Zugende würde dann nach ca. 1 Minute und 22 Sekunden vorbeifahren.
+
+Eva, Christoph und Evelyn sind gar nicht auf der Route.
+
 # GPS (Positionierung)
 
 Viele Funktionen erfordern die eigene Position, und zwar mit einer guten Genauigkeit. Dafür ist es ganz wichtig das GPS des Handys einzuschalten, und darauf zu achten, das Handy einen "Fix" hat. Um sich mit dem GPS System zu lokalisieren braucht das Handy Signale von mehreren Satelliten zu empfangen. Während das Handy nach Satelliten sucht, blinkt das GPS Symbol in der Status Leiste. Hier ist ein Beispiel (Samsung Galaxy W):
