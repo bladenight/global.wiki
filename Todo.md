@@ -1,8 +1,8 @@
-Todo until the announcement:
+Todo together with Greencity:
 * Link to github page from BN page
-* Update documentation: newest screenshots, hints about the GPS
+
+Todo until the announcement:
 * Update app page on the play store: newest screenshots, link to the official page...
-* Reduce logging
 * Social view: investigate if the displayed times are correct / useful
 * Icons for social live header (with index REL or ABS)
 
@@ -117,5 +117,7 @@ Done:
 * BUG: default friends name always jumps from friend1 to friend3 to friend5 etc
 * Import the traffic lights from the BN web page into the application
 * Update "About" page with actual links and addresses
+* Update documentation: newest screenshots, hints about the GPS
+* Reduce logging
 
 
