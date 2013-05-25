@@ -2,7 +2,6 @@ Todo together with Greencity:
 * Link to github page from BN page
 
 Todo until the announcement:
-* Update app page on the play store: newest screenshots, link to the official page...
 * Social view: investigate if the displayed times are correct / useful
 * Icons for social live header (with index REL or ABS)
 
@@ -119,5 +118,6 @@ Done:
 * Update "About" page with actual links and addresses
 * Update documentation: newest screenshots, hints about the GPS
 * Reduce logging
+* Update app page on the play store: newest screenshots, link to the official page...
 
 
