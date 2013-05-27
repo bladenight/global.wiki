@@ -2,10 +2,10 @@ Todo together with Greencity:
 * Link to github page from BN page
 
 Todo until the announcement:
-* Social view: investigate if the displayed times are correct / useful
 * Icons for social live header (with index REL or ABS)
 
 High prio:
+* Server: the parameters for the procession computation shall be stored in the configuration file
 * Investigate how to use "Beta versions" of the app as supported by the play store
 * Add visual feedback in case of connectivity issues between client and server
 * Map: add route name and length in the preview
@@ -120,5 +120,6 @@ Done:
 * Update documentation: newest screenshots, hints about the GPS
 * Reduce logging
 * Update app page on the play store: newest screenshots, link to the official page...
+* Social view: investigate if the displayed times are correct / useful
 
 
