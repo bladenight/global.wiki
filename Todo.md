@@ -6,6 +6,7 @@ Todo until the announcement:
 * Icons for social live header (with index REL or ABS)
 
 High prio:
+* Investigate how to use "Beta versions" of the app as supported by the play store
 * Add visual feedback in case of connectivity issues between client and server
 * Map: add route name and length in the preview
 * Investigate problems with the screen rotation and reenable if possible
