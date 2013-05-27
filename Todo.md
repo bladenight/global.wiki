@@ -6,6 +6,7 @@ Todo until the announcement:
 
 High prio:
 * Server: the parameters for the procession computation shall be stored in the configuration file
+* Selection: Icons look blurry on some devices (not necessarily high res). Investigate.
 * Automate the release process of the app
 * Investigate how to use "Beta versions" of the app as supported by the play store
 * Add visual feedback in case of connectivity issues between client and server
