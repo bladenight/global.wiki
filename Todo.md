@@ -5,8 +5,7 @@ Todo until the announcement:
 * Icons for social live header (with index REL or ABS)
 
 High prio:
-* Server: the parameters for the procession computation shall be stored in the configuration file
-* Selection: Icons look blurry on some devices (not necessarily high res). Investigate.
+* Selection: the globe icons is blurry, to investigate.
 * Automate the release process of the app
 * Investigate how to use "Beta versions" of the app as supported by the play store
 * Add visual feedback in case of connectivity issues between client and server
@@ -123,5 +122,6 @@ Done:
 * Reduce logging
 * Update app page on the play store: newest screenshots, link to the official page...
 * Social view: investigate if the displayed times are correct / useful
+* Server: the parameters for the procession computation shall be stored in the configuration file
 
 
