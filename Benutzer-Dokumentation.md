@@ -80,6 +80,8 @@ Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
 
+Freunde können bei einem langen Drucken auf deren Namen entfernt werden. Wenn Esther Andi entfernt, bekommt dann Esther den Status "obsolet" bei Andi. Andi bekommt dann keine Informationen mehr über Esther, und kann sie auch entfernen.
+
 # Tracking
 
 Es ist wichtig, dass das "Tracking" der App läuft, wenn Du auf der Blade Night in dem Zug mitfährst. Nur dann wirst Du als Teilnehmer berücksichtig, und die App braucht so viele Teilnehmer wie möglich, um die Position des Zuges zuverlässig zu berechnen. Darüber hinaus wird Deine Position erst bei Deinen Freunden angezeigt, wenn das Tracking läuft.
@@ -137,3 +139,13 @@ _Wer kann sehen, wo ich mich befinde, und wann ?_
 So dass jemand Deine Position sehen kannst, ist es erforderlich dass:
 * Ihr "Freunde" seid
 * Dein Tracking läuft (sieh Kapitel "Tracking")
+
+Freunde kannst Du jederzeit löschen (sieh oben).
+
+_Was wissen die Administratoren über mich ?_
+
+Auf dem Server werden folgende Daten gespeichert:
+* Beziehungen zwischen Benutzern (Freunde Funktion). Freund Namen werden **nicht** an den Server übertragen, sondern sind ausschliesslich auf dem eigenen Handy gespeichert. Der Administrator kann also nur sehen, dass "Benutzer 4548940" und "Benutzer 99450477" Freunde sind, hat allerdings keine Hinweise, wer diese Personnen sind.
+* Protokol der Positionen von allen Teilnehmern, um daraus Statistiken zu generieren. Allerdings wird nur die anonyme Kennung dafür verwendet. Es ist also technisch nicht möglich, einen Teilnehmer persönlich zu identifizieren. Der Administrator kann also das Bewegungsprofil vom "Benutzer 99450477" einsehen, wenn diese Person die App am laufen hatte, der Administrator hat allerdings keine Hinweise, wer diese Personne ist.
+
+
