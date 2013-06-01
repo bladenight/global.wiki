@@ -72,13 +72,28 @@ Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte s
 * Fertig !
 Ab dem Zeitpunkt können sich Esther und Andi gegenseitig in der App sehen.
 
-Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen.
+Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen (sieh den Kapitel "Tracking")
 
 Später wird die App auch in der Lage sein, den Code komfortabler zu verschicken (per SMS...).
 
 Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende Zeile angepasst werden:
 
 ![Friends edit](https://github.com/bladenight/global/raw/master/screenshots/friends-edit.png)
+
+# Tracking
+
+Es ist wichtig, dass das "Tracking" der App läuft, wenn Du auf der Blade Night in dem Zug mitfährst. Nur dann wirst Du als Teilnehmer berücksichtig, und die App braucht so viele Teilnehmer wie möglich, um die Position des Zuges zuverlässig zu berechnen. Darüber hinaus wird Deine Position erst bei Deinen Freunden angezeigt, wenn Dein Tracking läuft.
+
+Um das Tracking zu starten:
+* klicke auf dem Inline Skater Symbol auf der Hauptseite. Diese Taste wird 30 Minuten vor dem Start aktiv
+* alternativ kannst Du auch auf dem Abspiel-Dreieck oben klicken
+
+
+Das Tracking kann auf Wunsch gestartet und gestoppt werden. Es
+
+In dem globalen Status des Handys erscheint dann das Logo der Blade Night.
+
+ so lange, dass das Tracking läuft.
 
 # Live Funktionen
 
@@ -113,6 +128,10 @@ Um trotzdem die Funktionalitäten zu gewährleisten, werden die folgenden Daten 
 * eine zufällige Kennung, die bei der App Installation generiert wird. Sie ermöglicht den Dienst, den Zug zu berechnen und Freunde zu verwalten. Diese Kennung basiert **nicht** auf persönlichen Daten, wie Telefonnummer, Handykennung oder sonstiges. Sie ermöglicht deshalb nicht, den Benutzer zu identifizieren. Bei der Deinstallation der App wird diese Kennung unwiderruflich gelöscht.
 * die Zuordnung zwichen Kennungen, um die Freunde Funktion zu ermöglichen
 
+Hier zu diesem Thema Fragen und Antworten:
 
+_Wer kann sehen, wo ich mich befinde, und wann ?_
 
-
+So dass jemand Deine Position sehen kannst, ist es erforderlich dass:
+* Ihr "Freunde" seid
+* Dein Tracking läuft (sieh Kapitel "Tracking")
