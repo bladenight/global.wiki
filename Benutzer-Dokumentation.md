@@ -142,8 +142,8 @@ So dass jemand Deine Position sehen kannst, ist es erforderlich dass:
 
 Freunde kannst Du jederzeit löschen (sieh oben).
 
-## Was wissen die Administratoren über mich ?
+## Welche Daten werden über mich gesammelt ?
 
 Auf dem Server werden folgende Daten gespeichert:
 * Beziehungen zwischen Benutzern (Freunde Funktion). Freund Namen werden **nicht** an den Server übertragen, sondern sind ausschliesslich auf dem eigenen Handy gespeichert. Der Administrator kann also nur sehen, dass "Benutzer 4548940" und "Benutzer 99450477" Freunde sind, hat allerdings keine Hinweise, wer diese Personen sind.
-* Protokol der Positionen der Teilnehmer, um daraus Statistiken zu generieren. Allerdings wird nur die anonyme Kennung dafür verwendet. Es ist also technisch nicht möglich, einen Teilnehmer persönlich zu identifizieren. Der Administrator kann also das Bewegungsprofil vom "Benutzer 99450477" einsehen, wenn diese Person die App am laufen hatte, der Administrator hat allerdings keine Hinweise, wer diese Personne ist.
+* Protokol der Positionen der Teilnehmer, um daraus Statistiken zu generieren. Allerdings wird nur die anonyme Kennung dafür verwendet. Es ist also technisch nicht möglich, einen Teilnehmer persönlich zu identifizieren. Der Administrator kann zwar das Bewegungsprofil vom "Benutzer 99450477" einsehen, wenn diese Person die App am laufen hatte, er hat allerdings keine Hinweise, wer diese Personne ist.
