@@ -2,9 +2,9 @@ Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie
 
 # Feedback und Kontakt
 
-Wenn die App Dir gefällt, freuen wir uns auf Deiner positiven Bewertung auf dem Play Store!
+Wenn die App Dir gefällt, freuen wir uns auf Deine positive Bewertung auf dem Play Store!
 
-Sonst freuen uns auf Dein Feedback. Schreib uns an: app@aok-bladenight.de
+Falls Du der App nicht die beste Bewertung ("5") geben willst, informiere uns, wie wir die App verbessern können, oder über mögliche Schwierigkeiten.  Schreib uns dafür an: app@aok-bladenight.de
 
 # Funktionen
 
