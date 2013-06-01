@@ -4,7 +4,7 @@ Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie
 
 Wenn die App Dir gefällt, freuen wir uns auf Deine positive Bewertung auf dem Play Store!
 
-Falls Du der App nicht die beste Bewertung ("5") geben willst, informiere uns, wie wir die App verbessern können, oder über mögliche Schwierigkeiten.  Schreib uns dafür an: app@aok-bladenight.de
+Falls Du der App nicht die beste Bewertung ("5") geben willst, informiere uns, wie wir die App verbessern können, oder über mögliche Schwierigkeiten.  Schreib dafür einfach an: app@aok-bladenight.de
 
 # Funktionen
 
@@ -19,7 +19,7 @@ Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Gree
 
 # Installation
 
-Die Applikation heißt "AOK Blade Night" und kann [aus dem Google Play Store](https://play.google.com/store/apps/details?id=de.greencity.bladenightapp.android) herunterladen werden.
+Die Applikation heißt "AOK Blade Night" und kann aus dem [Google Play Store](https://play.google.com/store/apps/details?id=de.greencity.bladenightapp.android) herunterladen werden.
 
 # Hauptseite
 Auf der Hauptseite wird beim Start der App der nächste Termin angezeigt.
@@ -44,7 +44,7 @@ Dann erscheint die Strecke auf der Karte:
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-route.png)
 
-Während der Blade Night sieht die Anzeige dann so aus. Leider kann sie derzeit nur während der Veranstaltung getestet werden.
+Während der Blade Night sieht die Anzeige dann so aus. 
 
 ![Map route](https://github.com/bladenight/global/raw/master/screenshots/map-live.png)
 
@@ -60,8 +60,8 @@ Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet
 **Wichtig**: Die Namen der Freunde können beliebig ausgewählt und geändert werden, denn sie bleiben lokal auf dem Handy gespeichert. Die Identifizierung der Freunde erfolgt ausschließlich über den Code.
 
 Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte so aus:
-* Andi klickt auf dem "+"
-* Andi selektiert "Freund einladen"
+* Andi klickt auf "+"
+* Andi klickt auf "Freund einladen"
 * Andi gibt "Esther" als Freundnamen ein (oder auch "Schatzi", "Esti"... Aus Sicht der App macht es keinen Unterschied)
 * Ein Code wird angezeigt, zum Beispiel 123456
 * Andi gibt den Code an Esther weiter (zum Beispiel mündlich)
@@ -72,7 +72,7 @@ Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte s
 * Fertig !
 Ab dem Zeitpunkt können sich Esther und Andi gegenseitig in der App sehen.
 
-Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen (sieh den Kapitel "Tracking")
+Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen (siehe Abschnitt "Tracking")
 
 Später wird die App auch in der Lage sein, den Code komfortabler zu verschicken (per SMS...).
 
@@ -84,11 +84,11 @@ Freunde können bei einem langen Drucken auf deren Namen entfernt werden. Wenn E
 
 # Tracking
 
-Es ist wichtig, dass das "Tracking" der App läuft, wenn Du auf der Blade Night in dem Zug mitfährst. Nur dann wirst Du als Teilnehmer berücksichtig, und die App braucht so viele Teilnehmer wie möglich, um die Position des Zuges zuverlässig zu berechnen. Darüber hinaus wird Deine Position erst bei Deinen Freunden angezeigt, wenn das Tracking läuft.
+Es ist wichtig, dass das "Tracking" der App läuft, wenn Du auf der Blade Night im Zug mitfährst. Nur dann wirst Du als Teilnehmer berücksichtig, und die App braucht so viele Teilnehmer wie möglich, um die Position des Zuges zuverlässig zu berechnen. Darüber hinaus wird Deine Position erst bei Deinen Freunden angezeigt, wenn das Tracking läuft.
 
 Um das Tracking zu starten:
 * klicke auf dem Inline Skater Symbol auf der Hauptseite. Diese Taste wird 30 Minuten vor dem Start aktiv
-* alternativ kannst Du auch auf dem Abspiel-Dreieck oben klicken
+* alternativ kannst Du auch auf das Abspiel-Dreieck oben klicken
 
 ![Next event](https://github.com/bladenight/global/raw/master/screenshots/selection-next-event.png)
 
@@ -97,7 +97,7 @@ Wenn das Tracking läuft passiert folgendes:
 * Deine Position wird an Deine Freunde weitergeleitet
 * In dem globalen Status des Handys erscheint das Logo der Blade Night, mit dem Hinweis "Tracking läuft"
 
-Um das Tracking zu stoppen braucht Du nur auf dem "Stop" Rechteck oben zu klicken.
+Um das Tracking zu stoppen braucht Du nur auf das "Stop" Rechteck oben klicken.
 
 # Freunde Live sehen
 
@@ -110,40 +110,40 @@ Daraus weiss ich dass:
 * Klaus 72m vor mir ist
 * Ulrike ca. 1280m hinter mir ist
 
-Darüber hinaus, wenn ich jetzt anhalte, würde Ulrike ca. 31 Sekunden brauchen, um mich zu treffen, und das Zugende würde dann nach ca. 1 Minute und 22 Sekunden vorbeifahren.
+Wenn ich jetzt anhalten würde, würde Ulrike ca. 31 Sekunden brauchen, um mich zu überholen, und das Zugende würde nach ca. 1 Minute und 22 Sekunden vorbeifahren.
 
 Eva, Christoph und Evelyn sind gar nicht auf der Route.
 
 # GPS (Positionierung)
 
-Viele Funktionen erfordern die eigene Position, und zwar mit einer guten Genauigkeit. Dafür ist es ganz wichtig das GPS des Handys einzuschalten, und darauf zu achten, das Handy einen "Fix" hat. Um sich mit dem GPS System zu lokalisieren braucht das Handy Signale von mehreren Satelliten zu empfangen. Während das Handy nach Satelliten sucht, blinkt das GPS Symbol in der Status Leiste. Hier ist ein Beispiel (Samsung Galaxy W):
+Viele Funktionen erfordern die eigene Position, und zwar mit einer guten Genauigkeit. Dafür ist es  wichtig das GPS des Handys einzuschalten, und darauf zu achten, dass das Handy einen "Fix" hat. Um sich mit dem GPS System zu lokalisieren muss das Handy Signale von mehreren Satelliten empfangen. Während das Handy nach Satelliten sucht, blinkt das GPS Symbol in der Status Leiste. Hier ist ein Beispiel (Samsung Galaxy W):
 
 ![GPS, no fix](https://github.com/bladenight/global/raw/master/screenshots/gps.gif)
 
-Wenn das Handy den "Fix" hat, und damit die eigene Position genau ermitteln kann, leuchtet das Symbol:
+Wenn das Handy einen "Fix" hat, und damit die eigene Position genau ermitteln kann, leuchtet das Symbol:
 
 ![GPS, with fix](https://github.com/bladenight/global/raw/master/screenshots/gps.png)
 
 # Datenschutz und Privatsphäre
 
-Der Schutz Deiner Privatspäre ist uns sehr wichtig. Aus diesem Grund verlassen **keine** persönliche Daten Dein Handy. Telefonnummer, Namen, Email Adressen... werden von der App nicht gelesen, gesendet noch gesammelt.
+Der Schutz Deiner Privatspäre ist uns sehr wichtig. Aus diesem Grund verlassen **keine** persönliche Daten Dein Handy. Telefonnummer, Namen, Email Adressen... werden von der App weder gelesen, gesendet noch gesammelt.
 
 Um trotzdem die Funktionalitäten zu gewährleisten, werden die folgenden Daten erfasst und übertragen:
-* eine zufällige Kennung, die bei der App Installation generiert wird. Sie ermöglicht den Dienst, den Zug zu berechnen und Freunde zu verwalten. Diese Kennung basiert **nicht** auf persönlichen Daten, wie Telefonnummer, Handykennung oder sonstiges. Sie ermöglicht deshalb nicht, den Benutzer zu identifizieren. Bei der Deinstallation der App wird diese Kennung unwiderruflich gelöscht.
+* eine zufällige Kennung, die bei der App Installation generiert wird. Sie ermöglicht den Zug zu berechnen und Freunde zu verwalten. Diese Kennung basiert **nicht** auf persönlichen Daten, wie Telefonnummer, Handykennung oder sonstiges. Sie ermöglicht deshalb nicht, den Benutzer zu identifizieren. Bei der Deinstallation der App wird diese Kennung unwiderruflich gelöscht.
 * die Zuordnung zwichen Kennungen, um die Freunde Funktion zu ermöglichen
 
-Hier zu diesem Thema Fragen und Antworten:
+Fragen und Antworten zu diesem Thema:
 
 ## Wer kann sehen, wo ich mich befinde, und wann ?
 
-So dass jemand Deine Position sehen kannst, ist es erforderlich dass:
+Jemand kann Deine Position sehen, falls:
 * Ihr "Freunde" seid
 * Dein Tracking läuft (sieh Kapitel "Tracking")
 
-Freunde kannst Du jederzeit löschen (sieh oben).
+Freunde kannst Du jederzeit löschen (siehe oben).
 
 ## Welche Daten werden über mich gesammelt ?
 
 Auf dem Server werden folgende Daten gespeichert:
-* Beziehungen zwischen Benutzern (Freunde Funktion). Freund Namen werden **nicht** an den Server übertragen, sondern sind ausschliesslich auf dem eigenen Handy gespeichert. Der Administrator kann also nur sehen, dass "Benutzer 4548940" und "Benutzer 99450477" Freunde sind, hat allerdings keine Hinweise, wer diese Personen sind.
+* Beziehungen zwischen Benutzern (Freunde Funktion). Namen der Freunde werden **nicht** an den Server übertragen, sondern sind ausschliesslich auf dem eigenen Handy gespeichert. Der Administrator kann also nur sehen, dass "Benutzer 4548940" und "Benutzer 99450477" Freunde sind, hat allerdings keine Hinweise, wer diese Personen sind.
 * Protokol der Positionen der Teilnehmer, um daraus Statistiken zu generieren. Allerdings wird nur die anonyme Kennung dafür verwendet. Es ist also technisch nicht möglich, einen Teilnehmer persönlich zu identifizieren. Der Administrator kann zwar das Bewegungsprofil vom "Benutzer 99450477" einsehen, wenn diese Person die App am laufen hatte, er hat allerdings keine Hinweise, wer diese Personne ist.
