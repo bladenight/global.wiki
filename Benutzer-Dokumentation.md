@@ -55,13 +55,19 @@ Freunde können auf der Freunde Seite bearbeitet werden:
 
 ![Friends overview](https://github.com/bladenight/global/raw/master/screenshots/friends-overview.png)
 
-Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet dafür keine Benutzernamen, Passwörter oder ähnliches, sondern einen Code. Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte so aus:
+Freunde können mit dem "+" Taste hinzugefügt werden. Die Applikation verwendet dafür keine Benutzernamen, Passwörter oder ähnliches, sondern einen Code.
+
+**Wichtig**: Die Namen der Freunde können beliebig ausgewählt und geändert werden, denn sie bleiben lokal auf dem Handy gespeichert. Die Identifizierung der Freunde erfolgt ausschließlich über den Code.
+
+Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte so aus:
 * Andi klickt auf dem "+"
 * Andi selektiert "Freund einladen"
+* Andi gibt "Esther" als Freundnamen ein (oder auch "Schatzi", "Esti"... Aus Sicht der App macht es keinen Unterschied)
 * Ein Code wird angezeigt, zum Beispiel 123456
 * Andi gibt den Code an Esther weiter (zum Beispiel mündlich)
 * Esther klickt auf "+"
 * Esther klick auf "Freund bestätigen"
+* Esther gibt "Andi" als Freundnamen ein (oder auch "Schatzi", "Andreas"... Aus Sicht der App macht es keinen Unterschied)
 * Esther gibt den Code ein
 * Fertig !
 Ab dem Zeitpunkt können sich Esther und Andi gegenseitig in der App sehen.
@@ -103,9 +109,10 @@ Wenn das Handy den "Fix" hat, und damit die eigene Position genau ermitteln kann
 
 Der Schutz Deiner Privatspäre ist uns sehr wichtig. Aus diesem Grund verlassen **keine** persönliche Daten Dein Handy. Telefonnummer, Namen, Email Adressen... werden von der App nicht gelesen, gesendet noch gesammelt.
 
-Um die Grundfunktionalitäten zu gewährleisten, werden ausschliesslich die folgenden Daten erfasst und übertragen:
-* eine zufällige Kennung, die bei der App Installation generiert wird. Sie ermöglicht den Dienst, den Zug zu berechnen und die "Freunde" Funktionen. Diese Kennung basiert **nicht** auf persönlichen Daten, wie Telefonnummer, Handykennung oder sonstiges. Bei der Deinstallation der App wird diese Kennung unwiderruflich gelöscht
+Um trotzdem die Funktionalitäten zu gewährleisten, werden die folgenden Daten erfasst und übertragen:
+* eine zufällige Kennung, die bei der App Installation generiert wird. Sie ermöglicht den Dienst, den Zug zu berechnen und Freunde zu verwalten. Diese Kennung basiert **nicht** auf persönlichen Daten, wie Telefonnummer, Handykennung oder sonstiges. Sie ermöglicht deshalb nicht, den Benutzer zu identifizieren. Bei der Deinstallation der App wird diese Kennung unwiderruflich gelöscht.
 * die Zuordnung zwichen Kennungen, um die Freunde Funktion zu ermöglichen
+
 
 
 
