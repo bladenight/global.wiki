@@ -5,7 +5,7 @@ Todo until the announcement:
 * Icons for social live header (with index REL or ABS)
 
 High prio:
-* Selection: the globe icons is blurry, to investigate.
+* Selection: the globe icon is blurry, to investigate.
 * Selection: rework the animations of the page indicator (grow/shrink circles dynamically instead of moving a circle in the background)
 * Server: write test to verify that server doesn't send coordinates of the users to friends if their tracking is not running
 * Automate the release process of the app
