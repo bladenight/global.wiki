@@ -99,3 +99,13 @@ Wenn das Handy den "Fix" hat, und damit die eigene Position genau ermitteln kann
 
 ![GPS, with fix](https://github.com/bladenight/global/raw/master/screenshots/gps.png)
 
+# Datenschutz und Privatsphäre
+
+Der Schutz Deiner Privatspäre ist uns sehr wichtig. Aus diesem Grund verlassen **keine** persönliche Daten Dein Handy. Telefonnummer, Namen, Email Adressen... werden von der App nicht gelesen, gesendet noch gesammelt.
+
+Um die Grundfunktionalitäten zu gewährleisten, werden ausschliesslich die folgenden Daten erfasst und übertragen:
+* eine zufällige Kennung, die bei der App Installation generiert wird. Sie ermöglicht den Dienst, den Zug zu berechnen und die "Freunde" Funktionen. Diese Kennung basiert **nicht** auf persönlichen Daten, wie Telefonnummer, Handykennung oder sonstiges. Bei der Deinstallation der App wird diese Kennung unwiderruflich gelöscht
+* die Zuordnung zwichen Kennungen, um die Freunde Funktion zu ermöglichen
+
+
+
