@@ -15,7 +15,7 @@ Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
 * Live Anzeige der eigenen Position auf der Strecke und innerhalb des Zuges
 * Freunde hinzufügen und Live verfolgen
 
-Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt.
+Die App wird ehrenamtlich von Benjamin Uekermann und Olivier Croquette für Greencity, den Veranstalter der Blade Night, entwickelt. Greencity ist der Betreiber der Applikation.
 
 # Installation
 
