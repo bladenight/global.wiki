@@ -7,7 +7,6 @@ Todo until the announcement:
 High prio:
 * Selection: the globe icon is blurry, to investigate.
 * Selection: rework the animations of the page indicator (grow/shrink circles dynamically instead of moving a circle in the background)
-* Server: write test to verify that server doesn't send coordinates of the users to friends if their tracking is not running
 * Automate the release process of the app
 * Investigate how to use "Beta versions" of the app as supported by the play store
 * Add visual feedback in case of connectivity issues between client and server
@@ -125,5 +124,6 @@ Done:
 * Social view: investigate if the displayed times are correct / useful
 * Server: the parameters for the procession computation shall be stored in the configuration file
 * Map: add route name and length in the preview
+* Server: write test to verify that server doesn't send coordinates of the users to friends if their tracking is not running
 
 
