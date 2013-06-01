@@ -82,20 +82,22 @@ Die Eigenschaften der eigenen Freunde können beim klicken auf der entsprechende
 
 # Tracking
 
-Es ist wichtig, dass das "Tracking" der App läuft, wenn Du auf der Blade Night in dem Zug mitfährst. Nur dann wirst Du als Teilnehmer berücksichtig, und die App braucht so viele Teilnehmer wie möglich, um die Position des Zuges zuverlässig zu berechnen. Darüber hinaus wird Deine Position erst bei Deinen Freunden angezeigt, wenn Dein Tracking läuft.
+Es ist wichtig, dass das "Tracking" der App läuft, wenn Du auf der Blade Night in dem Zug mitfährst. Nur dann wirst Du als Teilnehmer berücksichtig, und die App braucht so viele Teilnehmer wie möglich, um die Position des Zuges zuverlässig zu berechnen. Darüber hinaus wird Deine Position erst bei Deinen Freunden angezeigt, wenn das Tracking läuft.
 
 Um das Tracking zu starten:
 * klicke auf dem Inline Skater Symbol auf der Hauptseite. Diese Taste wird 30 Minuten vor dem Start aktiv
 * alternativ kannst Du auch auf dem Abspiel-Dreieck oben klicken
 
+![Next event](https://github.com/bladenight/global/raw/master/screenshots/selection-next-event.png)
 
-Das Tracking kann auf Wunsch gestartet und gestoppt werden. Es
+Wenn das Tracking läuft passiert folgendes:
+* Deine Position wird für die Berechnung des Zuges berücksichtigt
+* Deine Position wird an Deine Freunde weitergeleitet
+* In dem globalen Status des Handys erscheint das Logo der Blade Night, mit dem Hinweis "Tracking läuft"
 
-In dem globalen Status des Handys erscheint dann das Logo der Blade Night.
+Um das Tracking zu stoppen braucht Du nur auf dem "Stop" Rechteck oben zu klicken.
 
- so lange, dass das Tracking läuft.
-
-# Live Funktionen
+# Freunde Live sehen
 
 Während der Blade Night, und wenn das Tracking läuft, werden die Live Daten der Freunde angezeigt:
 
