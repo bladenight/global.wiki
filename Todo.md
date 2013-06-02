@@ -19,7 +19,8 @@ High prio:
 * Graphical redesign
 * Dialog to inform about new features on start / when updates are available
 * Warn user if GPS system not available (when starting tracking and the map activity)
-* start screen showing advertisement (aok), logo, etc 
+* Start screen showing branding (aok), logo, etc 
+* Setup continuous integration server
 
 Lower prio:
 * center view on track or procession?
