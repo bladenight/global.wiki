@@ -5,6 +5,7 @@ Todo until the announcement:
 * Icons for social live header (with index REL or ABS)
 
 High prio:
+* Handle properly the case where no SD card is available
 * Selection: the globe icon is blurry, to investigate.
 * Selection: layout doesn't fit on small screen (Xperia ray).
 * Automate the release process of the app
