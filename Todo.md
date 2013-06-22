@@ -5,6 +5,7 @@ Todo until the announcement:
 * Icons for social live header (with index REL or ABS)
 
 High prio:
+* Display number of users online
 * Correct route east so that it starts at the right point
 * Menu icons are not visible on some devices
 * Handle properly the case where no SD card is available
