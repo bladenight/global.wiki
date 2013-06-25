@@ -6,5 +6,5 @@ v0.18
  * Routenname und -länge werden auf der Karte im Vorschaumodus oben angezeigt
 
 v0.16
-* auf der Hauptseite wird der Status aller Termine auf einem Blick angezeigt (grün/geld/rot)
+* auf der Hauptseite wird der Status aller Termine auf einem Blick angezeigt (grün/gelb/rot)
 
