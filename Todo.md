@@ -5,6 +5,7 @@ Todo until the announcement:
 * Icons for social live header (with index REL or ABS)
 
 High prio:
+* Push notifications for event status change
 * Display number of users online
 * Correct route east so that it starts at the right point
 * Menu icons are not visible on some devices
@@ -29,7 +30,6 @@ High prio:
 Lower prio:
 * center view on track or procession?
 * Social: add user instructions the first time the social activity is opened
-* push notifications for status change
 * Map View: change zoom when click on procession bar
 * Selection view: Background shall be a simplified map
 * Selection view: Route shall be displayed as overlay on top of map
