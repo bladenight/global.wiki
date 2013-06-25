@@ -1,5 +1,7 @@
 Todo together with Greencity:
 * Link to github page from BN page
+* Topics for the newsletter:
+** Friend feature
 
 Todo until the announcement:
 * Icons for social live header (with index REL or ABS)
@@ -9,25 +11,27 @@ High prio:
 * Display number of users online
 * Correct route east so that it starts at the right point
 * Menu icons are not visible on some devices
+* Selection: layout doesn't fit on small screen (Xperia ray) (check again)
+* Show offline/online on social view live
+* Map view: implement time out of the displayed information (1min)
+* Warn user if GPS system not available (when starting tracking and the map activity)
+* Statistics activity
+* Update application logo
+* Splash screen showing branding (aok), logo, etc 
+* Dialog to inform about new features on start, when updates are available or about unused features
+* Selection: Make stroke width of the circles density independent
 * Handle properly the case where no SD card is available
 * Selection: the globe icon is blurry, to investigate.
-* Selection: layout doesn't fit on small screen (Xperia ray).
-* Automate the release process of the app
-* Investigate how to use "Beta versions" of the app as supported by the play store
-* Add visual feedback in case of connectivity issues between client and server
-* Investigate problems with the screen rotation and reenable if possible
-* show offline/online on social view live
-* Stop the service automatically when the event is finished
-* Stop the service automatically when the battery gets too low
-* Social view: use circles instead of squares to be aligned with the map symbols
-* Map view: implement time out of the displayed information (1min)
-* Graphical redesign
-* Dialog to inform about new features on start / when updates are available
-* Warn user if GPS system not available (when starting tracking and the map activity)
-* Start screen showing branding (aok), logo, etc 
-* Setup continuous integration server
 
 Lower prio:
+* Setup continuous integration server
+* Graphical redesign (background image...)
+* Stop the service automatically when the event is finished
+* Stop the service automatically when the battery gets too low
+* Automate the release process of the app
+* Investigate how to use "Beta versions" of the app as supported by the play store
+* Investigate problems with the screen rotation and reenable if possible
+* Add visual feedback in case of connectivity issues between client and server (live)
 * center view on track or procession?
 * Social: add user instructions the first time the social activity is opened
 * Map View: change zoom when click on procession bar
