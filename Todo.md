@@ -15,7 +15,7 @@ High prio:
 * Show offline/online on social view live
 * Map view: implement time out of the displayed information (1min)
 * Warn user if GPS system not available (when starting tracking and the map activity)
-* Statistics activity
+* Statistics activity (https://code.google.com/p/achartengine/)
 * Update application logo
 * Splash screen showing branding (aok), logo, etc 
 * Dialog to inform about new features on start, when updates are available or about unused features
