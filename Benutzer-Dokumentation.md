@@ -72,6 +72,8 @@ Wenn Andi als Blade Night Freundin Esther hinzufügen will, sehen die Schritte s
 * Fertig !
 Ab dem Zeitpunkt können sich Esther und Andi gegenseitig in der App sehen.
 
+Achtung: die Codes fallen nach einem Tag aus. In dem Beispiel muss also Esther den Code innerhalb von einem Tag verwenden.
+
 Unabhängig von den echten Terminen kann jederzeit jeder Freund das Tracking aktivieren mit dem "Abspielen" Dreckeck in dem Menü, oder der Inline Skater Taste auf der Hauptseite. Wenn das Tracking läuft können alle Freunde die eigene Position auf der Karte sehen (siehe Abschnitt "Tracking")
 
 Später wird die App auch in der Lage sein, den Code komfortabler zu verschicken (per SMS...).
