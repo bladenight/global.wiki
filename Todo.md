@@ -17,9 +17,7 @@ High prio:
 * Warn user if GPS system not available (when starting tracking and the map activity)
 * Statistics activity (https://code.google.com/p/achartengine/)
 * Update application logo
-* Splash screen showing branding (aok), logo, etc 
 * Dialog to inform about new features on start, when updates are available or about unused features
-* Selection: Make stroke width of the circles density independent
 * Handle properly the case where no SD card is available
 * Selection: the globe icon is blurry, to investigate.
 
@@ -51,6 +49,8 @@ Lower prio:
 
 
 Done:
+* Selection: Make stroke width of the circles density independent
+* Splash screen showing branding (aok), logo, etc 
 * Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
 * Add column titles in the live social view
 * track names english/german ?
