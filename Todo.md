@@ -16,7 +16,6 @@ High prio:
 * Map view: implement time out of the displayed information (1min)
 * Warn user if GPS system not available (when starting tracking and the map activity)
 * Statistics activity (https://code.google.com/p/achartengine/)
-* Update application logo
 * Dialog to inform about new features on start, when updates are available or about unused features
 * Handle properly the case where no SD card is available
 
@@ -49,6 +48,7 @@ Lower prio:
 
 
 Done:
+* Update application logo
 * Selection: the globe icon is blurry, to investigate.
 * Selection: Make stroke width of the circles density independent
 * Splash screen showing branding (aok), logo, etc 
