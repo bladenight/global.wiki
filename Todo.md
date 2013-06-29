@@ -19,7 +19,7 @@ High prio:
 * Update application logo
 * Dialog to inform about new features on start, when updates are available or about unused features
 * Handle properly the case where no SD card is available
-* Selection: the globe icon is blurry, to investigate.
+
 
 Lower prio:
 * Setup continuous integration server
@@ -49,6 +49,7 @@ Lower prio:
 
 
 Done:
+* Selection: the globe icon is blurry, to investigate.
 * Selection: Make stroke width of the circles density independent
 * Splash screen showing branding (aok), logo, etc 
 * Selection view: add possibility to define a custom color in addition to the predefined colors (to be finalized)
