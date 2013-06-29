@@ -3,9 +3,6 @@ Todo together with Greencity:
 * Topics for the newsletter:
 ** Friend feature
 
-Todo until the announcement:
-* Icons for social live header (with index REL or ABS)
-
 High prio:
 * Push notifications for event status change
 * Display number of users online
@@ -17,7 +14,7 @@ High prio:
 * Warn user if GPS system not available (when starting tracking and the map activity)
 * Statistics activity (https://code.google.com/p/achartengine/)
 * Dialog to inform about new features on start, when updates are available or about unused features
-* Handle properly the case where no SD card is available
+
 
 
 Lower prio:
@@ -48,6 +45,7 @@ Lower prio:
 
 
 Done:
+* Handle properly the case where no SD card is available
 * Update application logo
 * Selection: the globe icon is blurry, to investigate.
 * Selection: Make stroke width of the circles density independent
