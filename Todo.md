@@ -13,7 +13,7 @@ High prio:
 * Map view: implement time out of the displayed information (1min)
 * Warn user if GPS system not available (when starting tracking and the map activity)
 * Statistics activity (https://code.google.com/p/achartengine/)
-* Dialog to inform about new features on start, when updates are available or about unused features
+* server connection for announcement feature (see SelectionActivity.openAnnouncement())
 
 
 
@@ -45,6 +45,8 @@ Lower prio:
 
 
 Done:
+
+* Dialog to inform about new features on start, when updates are available or about unused features
 * Handle properly the case where no SD card is available
 * Update application logo
 * Selection: the globe icon is blurry, to investigate.
