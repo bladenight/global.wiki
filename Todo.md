@@ -5,6 +5,8 @@ Todo together with Greencity:
 
 High prio:
 * Push notifications for event status change
+* Add WAKE_LOCK
+* Display number of participants for past events
 * Display number of users online
 * Correct route east so that it starts at the right point
 * Menu icons are not visible on some devices
