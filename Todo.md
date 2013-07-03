@@ -16,6 +16,7 @@ High prio:
 * Warn user if GPS system not available (when starting tracking and the map activity)
 * Statistics activity (https://code.google.com/p/achartengine/)
 * server connection for announcement feature (see SelectionActivity.openAnnouncement())
+* reload of map material if the download got cancelled
 
 
 
