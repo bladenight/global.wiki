@@ -5,7 +5,7 @@ Todo together with Greencity:
 
 High prio:
 * Push notifications for event status change
-* Add WAKE_LOCK
+* Encourage to start tracking service (for instance, show message "Viewer mode", "Zuschauer Modus" on the map)
 * Display number of participants for past events
 * Display number of users online
 * Correct route east so that it starts at the right point
