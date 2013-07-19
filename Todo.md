@@ -4,6 +4,7 @@ Todo together with Greencity:
 ** Friend feature
 
 High prio:
+* Selection activity: 2 pixels not visible left and right (circles)
 * Push notifications for event status change
 * Encourage to start tracking service (for instance, show message "Viewer mode", "Zuschauer Modus" on the map)
 * Display number of participants for past events
