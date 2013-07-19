@@ -8,19 +8,19 @@ High prio:
 * Display number of users online
 * Improve application logo
 * Selection activity: 2 pixels not visible left and right (circles)
+* Statistics: Display number of participants for past events
+* Correct route east so that it starts at the right point
 
 Mid prio:
 * Test toast messages when no SD card inserted
 * Push notifications for event status change
 * Encourage to start tracking service (for instance, show message "Viewer mode", "Zuschauer Modus" on the map)
-* Display number of participants for past events
-* Correct route east so that it starts at the right point
 * Menu icons are not visible on some devices
 * Selection: layout doesn't fit on small screen (Xperia ray) (check again)
 * Show offline/online on social view live
 * Map view: implement time out of the displayed information (1min)
 * Warn user if GPS system not available (when starting tracking and the map activity)
-* Statistics activity (https://code.google.com/p/achartengine/)
+* Statistics: graphs (https://code.google.com/p/achartengine/)
 * reload of map material if the download got cancelled
 
 
