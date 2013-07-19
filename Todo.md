@@ -4,11 +4,16 @@ Todo together with Greencity:
 ** Friend feature
 
 High prio:
+* Server connection for announcement feature (see SelectionActivity.openAnnouncement())
+* Display number of users online
+* Improve application logo
 * Selection activity: 2 pixels not visible left and right (circles)
+
+Mid prio:
+* Test toast messages when no SD card inserted
 * Push notifications for event status change
 * Encourage to start tracking service (for instance, show message "Viewer mode", "Zuschauer Modus" on the map)
 * Display number of participants for past events
-* Display number of users online
 * Correct route east so that it starts at the right point
 * Menu icons are not visible on some devices
 * Selection: layout doesn't fit on small screen (Xperia ray) (check again)
@@ -16,7 +21,6 @@ High prio:
 * Map view: implement time out of the displayed information (1min)
 * Warn user if GPS system not available (when starting tracking and the map activity)
 * Statistics activity (https://code.google.com/p/achartengine/)
-* server connection for announcement feature (see SelectionActivity.openAnnouncement())
 * reload of map material if the download got cancelled
 
 
@@ -52,7 +56,6 @@ Done:
 
 * Dialog to inform about new features on start, when updates are available or about unused features
 * Handle properly the case where no SD card is available
-* Update application logo
 * Selection: the globe icon is blurry, to investigate.
 * Selection: Make stroke width of the circles density independent
 * Splash screen showing branding (aok), logo, etc 
