@@ -1,7 +1,7 @@
 Todo together with Greencity:
 * Link to github page from BN page
 * Topics for the newsletter:
-** Friend feature
+ * Friend feature
 
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
