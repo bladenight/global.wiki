@@ -8,7 +8,7 @@ High prio:
 * Display number of users online
 * Improve application logo
 * Selection activity: 2 pixels not visible left and right (circles)
-* Statistics: Display number of participants for past events
+* Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
 * Correct route east so that it starts at the right point
 
 Mid prio:
