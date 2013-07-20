@@ -1,12 +1,9 @@
 Todo together with Greencity:
 * Link to github page from BN page
-* Topics for the newsletter:
- * Friend feature
 
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
 * Display number of users online
-* Improve application logo
 * Selection activity: 2 pixels not visible left and right (circles)
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
 * Correct route east so that it starts at the right point
@@ -53,7 +50,7 @@ Lower prio:
 
 
 Done:
-
+* Improve application logo
 * Dialog to inform about new features on start, when updates are available or about unused features
 * Handle properly the case where no SD card is available
 * Selection: the globe icon is blurry, to investigate.
