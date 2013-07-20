@@ -1,5 +1,6 @@
 Todo together with Greencity:
 * Link to github page from BN page
+* radio ad for new version
 
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
