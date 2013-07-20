@@ -39,6 +39,7 @@ Lower prio:
 * Selection view: Route shall be displayed as overlay on top of map
 * Social view: add timeout/error handling for server commands
 * Global: Notify server when stopping tracking service
+* Social View: show how often your friends and you participated
 * Social view: show head and tail with a nice design
 * Social View: Add friend via SMS
 * Social View: Add friend via QR code
