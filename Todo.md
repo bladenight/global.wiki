@@ -7,7 +7,6 @@ High prio:
 * Display number of users online
 * Selection activity: 2 pixels not visible left and right (circles)
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
-* Correct route east so that it starts at the right point
 
 Mid prio:
 * Test toast messages when no SD card inserted
