@@ -20,7 +20,7 @@ Mid prio:
 * Warn user if GPS system not available (when starting tracking and the map activity)
 * Statistics: graphs (https://code.google.com/p/achartengine/)
 * reload of map material if the download got cancelled
-
+* Map: indicate direction of the route
 
 
 Lower prio:
