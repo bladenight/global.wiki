@@ -22,6 +22,7 @@ Mid prio:
 
 
 Lower prio:
+* Map: color of the route and of the mittlerer Ring are too similar
 * Setup continuous integration server
 * Graphical redesign (background image...)
 * Stop the service automatically when the event is finished
