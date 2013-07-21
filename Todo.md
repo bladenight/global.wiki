@@ -6,6 +6,7 @@ High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
 * Display number of users online
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
+* Map icon in the action bar is much too big
 
 Mid prio:
 * Test toast messages when no SD card inserted
