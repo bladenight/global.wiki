@@ -47,7 +47,7 @@ Lower prio:
 * Map view: during download, display amount of data downloaded instead of x/100
 * Update help text from server
 * Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
-
+* Get support directly from the app, including attachment of log files
 
 
 
