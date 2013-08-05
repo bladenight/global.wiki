@@ -48,7 +48,7 @@ Lower prio:
 * Update help text from server
 * Add a class in "bladenightapp-common" to handle merging data from multiple location providers. The current one in bladenightapp-android is rudimentary and has no tests
 * Get support directly from the app, including attachment of log files
-
+* Take phone time zone in consideration to find out if an event is started or not
 
 
 Done:
