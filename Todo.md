@@ -5,6 +5,7 @@ Todo together with Greencity:
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
 * Display number of users online
+* Display number of participants for past events
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
 
 Mid prio:
