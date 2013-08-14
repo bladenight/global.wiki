@@ -9,7 +9,6 @@ High prio:
 * Map icon in the action bar is much too big - should be OK now???
 
 Mid prio:
-* Test toast messages when no SD card inserted
 * Push notifications for event status change
 * Encourage to start tracking service (for instance, show message "Viewer mode", "Zuschauer Modus" on the map)
 * Menu icons are not visible on some devices
