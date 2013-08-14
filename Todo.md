@@ -4,14 +4,11 @@ Todo together with Greencity:
 
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
-* Display number of users online
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
 
 Mid prio:
 * Push notifications for event status change
 * Encourage to start tracking service (for instance, show message "Viewer mode", "Zuschauer Modus" on the map)
-* Menu icons are not visible on some devices
-* Selection: layout doesn't fit on small screen (Xperia ray) (check again)
 * Show offline/online on social view live
 * Map view: implement time out of the displayed information (1min)
 * Warn user if GPS system not available (when starting tracking and the map activity)
@@ -142,5 +139,7 @@ Done:
 * Selection: rework the animations of the page indicator (grow/shrink circles dynamically instead of moving a circle in the background)
 * Map icon in the action bar is much too big
 * Display number of participants for past events
+* Display number of tracked users
+* Menu icons are not visible on some devices
 
 
