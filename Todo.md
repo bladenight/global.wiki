@@ -5,7 +5,6 @@ Todo together with Greencity:
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
 * Display number of users online
-* Display number of participants for past events
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
 
 Mid prio:
@@ -142,5 +141,6 @@ Done:
 * Server: write test to verify that server doesn't send coordinates of the users to friends if their tracking is not running
 * Selection: rework the animations of the page indicator (grow/shrink circles dynamically instead of moving a circle in the background)
 * Map icon in the action bar is much too big
+* Display number of participants for past events
 
 
