@@ -1,3 +1,12 @@
+v1.19
+* Wichtige Neuerungen:
+ * diese Version funktionniert mit Android 2.2 (Froyo)
+ * Anzahl von Teilnehmern für vergangenen Blade Nights wird angezeigt
+ * Anzahl von Live App Benutzern wird über der Live Karte angezeigt
+* Andere Neuerungen:
+ * Wenn eine Seite mit Live Informationen aktualisiert wird, werden die Informationen sofort aus dem Server aktualisiert, anstatt nach einigen Sekunden
+ * Verschiedene grafischen Verbesserungen
+
 v0.18
 * Wichtige Neuerungen:
  * der Track des Benutzers wird automatisch auf dem Handy gespeichert wenn das Tracking Service läuft. In einer zukünftigen Version werden die Daten bewertet um Statistiken und Graphiken anzuzeigen.
