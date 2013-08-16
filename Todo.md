@@ -5,6 +5,7 @@ Todo together with Greencity:
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
+* The bar of the "p" of "participants" is hidden on the selection view
 
 Mid prio:
 * Push notifications for event status change
