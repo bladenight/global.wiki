@@ -1,6 +1,6 @@
 v1.19
 * Wichtige Neuerungen:
- * diese Version funktionniert mit Android 2.2 (Froyo)
+ * Diese Version funktionniert mit Android 2.2 (Froyo)
  * Anzahl von Teilnehmern für vergangenen Blade Nights wird angezeigt
  * Anzahl von Live App Benutzern wird über der Live Karte angezeigt
 * Andere Neuerungen:
