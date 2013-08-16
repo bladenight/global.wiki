@@ -5,7 +5,7 @@ v1.19
  * Anzahl von Live App Benutzern wird über der Live Karte angezeigt
 * Andere Neuerungen:
  * Wenn eine Seite mit Live Informationen aktualisiert wird, werden die Informationen sofort aus dem Server aktualisiert, anstatt nach einigen Sekunden
- * Verschiedene grafischen Verbesserungen
+ * Verschiedene graphische Verbesserungen
 
 v0.18
 * Wichtige Neuerungen:
