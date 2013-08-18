@@ -6,6 +6,7 @@ High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
 * Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
 * The bar of the "p" of "participants" is hidden on the selection view
+* According to a review on the play store, the app cannot download the map file on a Galaxy S3
 
 Mid prio:
 * Push notifications for event status change
