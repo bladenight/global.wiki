@@ -8,9 +8,3 @@ Here is the info about the upcoming version (2013):
 
 Check out also [the list of all pages on this Wiki](https://github.com/bladenight/global/wiki/_pages).
 
-Here is the info about the other applications:
-  * BladeGuard Tracker (Jakob)
-    * [[Jakob Protokoll]]
-    * [[Jakob Node Server Setup]]
-  * Bladenight App (Olivier, legacy)
-    * [[Olivier How to build]]
