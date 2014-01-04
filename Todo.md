@@ -4,7 +4,7 @@ Todo together with Greencity:
 
 High prio:
 * Server connection for announcement feature (see SelectionActivity.openAnnouncement())
-* Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration
+* Statistics: Text statistics: number of participants, number of tracked users, route length, average speed of the whole event (lenght/time), duration -> under work (Ben)
 * The bar of the "p" of "participants" is hidden on the selection view
 * According to a review on the play store, the app cannot download the map file on a Galaxy S3
 
