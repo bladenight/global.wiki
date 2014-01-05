@@ -13,7 +13,7 @@ Mid prio:
 * Show offline/online on social view live
 * Map view: implement time out of the displayed information (1min)
 * Warn user if GPS system not available (when starting tracking and the map activity)
-* Statistics: graphs (https://code.google.com/p/achartengine/)
+* Statistics: graphs (https://code.google.com/p/achartengine/) (Ben will start working on that)
 * reload of map material if the download got cancelled
 * Map: indicate direction of the route
 
