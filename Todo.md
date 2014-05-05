@@ -16,6 +16,7 @@ Mid prio:
 * Statistics: graphs (https://code.google.com/p/achartengine/) (Ben will start working on that)
 * reload of map material if the download got cancelled
 * Map: indicate direction of the route
+* Handle timeout of websockets commands
 
 
 Lower prio:
