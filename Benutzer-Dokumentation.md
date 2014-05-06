@@ -150,7 +150,7 @@ Jemand kann Deine Position sehen, falls:
 * Ihr "Freunde" seid
 * Dein Tracking läuft (sieh Kapitel "Tracking")
 
-Freunde kannst Du jederzeit löschen (siehe oben).
+Freunde kannst Du jederzeit löschen (siehe oben). Dann kann keiner den anderen auf der Karte mehr sehen.
 
 ## Welche Daten werden über mich gesammelt ?
 
