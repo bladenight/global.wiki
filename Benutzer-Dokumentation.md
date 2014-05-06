@@ -126,6 +126,14 @@ Wenn das Handy einen "Fix" hat, und damit die eigene Position genau ermitteln ka
 
 ![GPS, with fix](https://github.com/bladenight/global/raw/master/screenshots/gps.png)
 
+# Probleme und Lösungen
+
+## Keine Termine werden angezeigt, der Startbildschirm bleibt schwarz
+
+Es liegt sehr wahrscheinlich daran, daß der Blade Night Server nicht erreichbar ist. In diesem Fall sollte die Netzwerkkonfiguration geprüft werden. Ein Wechsel zu einem (anderen) WLAN Hotspots oder dem 2G/3G Netzwerk kann auch helfen. Wenn das Problem besteht, schick uns einfach eine Email an app@aok-bladenight.de mit dem Namen des Mobilfunkanbieters.
+
+![Netzwerkproblem](https://github.com/bladenight/global/raw/master/screenshots/netzwerk-problem.png)
+
 # Datenschutz und Privatsphäre
 
 Der Schutz Deiner Privatspäre ist uns sehr wichtig. Aus diesem Grund verlassen **keine** persönliche Daten Dein Handy. Telefonnummer, Namen, Email Adressen... werden von der App weder gelesen, gesendet noch gesammelt.
