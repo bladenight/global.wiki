@@ -1,3 +1,6 @@
+v1.20
+* Text wird angezeigt, wenn die Termine von dem Server heruntergeladen werden. So werden Netzwerkprobleme sichtbar
+
 v1.19
 * Wichtige Neuerungen:
  * Diese Version funktionniert mit Android 2.2 (Froyo)
