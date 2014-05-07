@@ -1,4 +1,4 @@
-v1.21
+v1.22
 * Text wird angezeigt, wenn die Termine von dem Server heruntergeladen werden. So werden Netzwerkprobleme sichtbar
 
 v1.19
