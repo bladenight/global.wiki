@@ -140,7 +140,7 @@ Der Schutz Deiner Privatspäre ist uns sehr wichtig. Aus diesem Grund verlassen 
 
 Um trotzdem die Funktionalitäten zu gewährleisten, werden die folgenden Daten erfasst und übertragen:
 * eine zufällige Kennung, die bei der App Installation generiert wird. Sie ermöglicht den Zug zu berechnen und Freunde zu verwalten. Diese Kennung basiert **nicht** auf persönlichen Daten, wie Telefonnummer, Handykennung oder sonstiges. Sie ermöglicht deshalb nicht, den Benutzer zu identifizieren. Bei der Deinstallation der App wird diese Kennung unwiderruflich gelöscht.
-* die Zuordnung zwichen Kennungen, um die Freunde Funktion zu ermöglichen
+* die Verlinkung zwischen Kennungen, um die Freunde Funktion zu ermöglichen
 
 Fragen und Antworten zu diesem Thema:
 
