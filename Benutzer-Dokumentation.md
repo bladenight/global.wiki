@@ -1,4 +1,4 @@
-Die offizielle AOK Blade Night Applikation ist eine Neuheit der Saison 2013. Sie ist derzeit nur für Android verfügbar. Eine Version für iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
+Die offizielle AOK Blade Night Applikation gibt es seit 2013. Sie ist im Moment nur für Android verfügbar. Eine Version für iPhone ist zwar auch vorgesehen aber noch nicht konkret geplant.
 
 # Feedback und Kontakt
 
@@ -9,7 +9,7 @@ Falls Du der App nicht die beste Bewertung ("5") geben willst, informiere uns, w
 # Funktionen
 
 Die App bietet allen Blade Night Teilnehmern folgende Funktionen an:
-* Übersicht über kommende und vergangene Termine
+* Übersicht der kommenden und vergangenen Termine
 * Anzeige der Strecken auf der Karte
 * Live Anzeige des Zuges während der Blade Night
 * Live Anzeige der eigenen Position auf der Strecke und innerhalb des Zuges
